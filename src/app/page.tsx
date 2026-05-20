@@ -11,6 +11,7 @@ import ExecFAQ from './components/landing/exec-faq'
 import ExecPartners from './components/landing/exec-partners'
 import ExecCTA from './components/landing/exec-cta'
 import ExecFooter from './components/landing/exec-footer'
+import ChatDemo from './components/landing/chat-demo'
 
 // Sub-pages
 import PageCheckin from './components/pages/products/page-checkin'
@@ -34,12 +35,13 @@ import PageCookies from './components/pages/legal/page-cookies'
 import PageGdpr from './components/pages/legal/page-gdpr'
 import PageLicenses from './components/pages/legal/page-licenses'
 
-export type PageId = 'landing' | 'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
+export type PageId = 'landing' | 'chat' | 'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
   'about' | 'careers' | 'blog' | 'press' | 'partners-page' |
   'help' | 'api-docs' | 'status' | 'community' | 'contact-page' |
   'privacy' | 'terms' | 'cookies' | 'gdpr' | 'licenses'
 
 const pageComponents: Record<Exclude<PageId, 'landing'>, React.ComponentType> = {
+  'chat': ChatDemo,
   'checkin': PageCheckin,
   'baggage': PageBaggage,
   'biometrics': PageBiometrics,

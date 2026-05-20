@@ -28,6 +28,11 @@ export default function ExecHero() {
     if (el) el.scrollIntoView({ behavior: 'smooth' })
   }
 
+  const goToDemo = () => {
+    window.dispatchEvent(new CustomEvent('navigate', { detail: { page: 'chat' } }))
+    window.scrollTo({ top: 0 })
+  }
+
   return (
     <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-slate-900">
       {/* Background Image — Unsplash B2B corporate airport */}
@@ -95,7 +100,7 @@ export default function ExecHero() {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4 mb-10 sm:mb-12">
               <button
-                onClick={scrollToContact}
+                onClick={goToDemo}
                 className="group inline-flex items-center justify-center gap-2.5 bg-white text-blue-950 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-base sm:text-lg font-bold hover:bg-blue-50 transition-all shadow-2xl shadow-black/20 hover:shadow-black/30 hover:-translate-y-0.5"
               >
                 Voir la demo

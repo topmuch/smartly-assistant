@@ -34,6 +34,12 @@ export default function ExecNavbar() {
     if (el) el.scrollIntoView({ behavior: 'smooth' })
   }
 
+  const goToDemo = () => {
+    setMobileOpen(false)
+    window.dispatchEvent(new CustomEvent('navigate', { detail: { page: 'chat' } }))
+    window.scrollTo({ top: 0 })
+  }
+
   const toggleTheme = () => {
     setTheme(theme === 'dark' ? 'light' : 'dark')
   }
@@ -95,7 +101,7 @@ export default function ExecNavbar() {
             )}
 
             <button
-              onClick={() => scrollTo('#contact')}
+              onClick={goToDemo}
               className="hidden sm:inline-flex items-center gap-2 bg-blue-900 text-white px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-blue-800 transition-all shadow-lg shadow-blue-900/20 hover:shadow-blue-900/40 hover:-translate-y-0.5"
             >
               Voir la demo
@@ -133,7 +139,7 @@ export default function ExecNavbar() {
                 </button>
               ))}
               <button
-                onClick={() => scrollTo('#contact')}
+                onClick={goToDemo}
                 className="w-full mt-2 bg-blue-900 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-blue-800 transition-all"
               >
                 Voir la demo
