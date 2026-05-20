@@ -14,28 +14,28 @@ const tocItems = [
 
 const cookies = [
   {
-    name: 'aeroassist_session',
+    name: 'smartly_session',
     category: 'Essentiel',
     purpose: 'Maintien de la session utilisateur et authentification',
     duration: '24 heures',
     provider: 'Smartly Assistant',
   },
   {
-    name: 'aeroassist_csrf',
+    name: 'smartly_csrf',
     category: 'Essentiel',
     purpose: 'Protection contre les attaques CSRF (Cross-Site Request Forgery)',
     duration: '24 heures',
     provider: 'Smartly Assistant',
   },
   {
-    name: 'aeroassist_preferences',
+    name: 'smartly_preferences',
     category: 'Préférence',
     purpose: 'Sauvegarde des préférences linguistiques et du thème (clair/sombre)',
     duration: '1 an',
     provider: 'Smartly Assistant',
   },
   {
-    name: 'aeroassist_consent',
+    name: 'smartly_consent',
     category: 'Essentiel',
     purpose: 'Enregistrement du consentement aux cookies',
     duration: '1 an',

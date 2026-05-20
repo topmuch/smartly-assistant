@@ -28,10 +28,10 @@ const endpoints = [
 ]
 
 const sdks = [
-  { name: 'Python', version: 'v3.2.1', icon: '🐍', install: 'pip install aeroassist-sdk', color: 'border-yellow-300 dark:border-yellow-700 bg-yellow-50 dark:bg-yellow-950/30' },
-  { name: 'Node.js', version: 'v2.8.0', icon: '🟢', install: 'npm install @aeroassist/sdk', color: 'border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/30' },
-  { name: 'Java', version: 'v1.5.3', icon: '☕', install: 'Maven: com.aeroassist:sdk', color: 'border-orange-300 dark:border-orange-700 bg-orange-50 dark:bg-orange-950/30' },
-  { name: 'Go', version: 'v1.1.0', icon: '🔵', install: 'go get github.com/aeroassist/sdk-go', color: 'border-cyan-300 dark:border-cyan-700 bg-cyan-50 dark:bg-cyan-950/30' },
+  { name: 'Python', version: 'v3.2.1', icon: '🐍', install: 'pip install smartlyassistant-sdk', color: 'border-yellow-300 dark:border-yellow-700 bg-yellow-50 dark:bg-yellow-950/30' },
+  { name: 'Node.js', version: 'v2.8.0', icon: '🟢', install: 'npm install @smartlyassistant/sdk', color: 'border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/30' },
+  { name: 'Java', version: 'v1.5.3', icon: '☕', install: 'Maven: com.smartlyassistant:sdk', color: 'border-orange-300 dark:border-orange-700 bg-orange-50 dark:bg-orange-950/30' },
+  { name: 'Go', version: 'v1.1.0', icon: '🔵', install: 'go get github.com/smartlyassistant/sdk-go', color: 'border-cyan-300 dark:border-cyan-700 bg-cyan-50 dark:bg-cyan-950/30' },
 ]
 
 const rateLimits = [
@@ -47,7 +47,7 @@ const methodColors: Record<string, string> = {
   DELETE: 'bg-rose-100 text-rose-700 dark:bg-rose-900/60 dark:text-rose-300',
 }
 
-const codeExample = `curl -X GET "https://api.aeroassist.com/api/v1/flights" \\
+const codeExample = `curl -X GET "https://api.smartlyassistant.com/api/v1/flights" \\
   -H "Authorization: Bearer sk_live_abc123..." \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -120,7 +120,7 @@ export default function PageApiDocs() {
               <h3 className="font-semibold text-slate-900 dark:text-white text-sm">URL de base</h3>
             </div>
             <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
-              Base URL : <code className="text-xs bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 rounded">https://api.aeroassist.com/api/v1</code>. Toutes les requêtes doivent utiliser HTTPS. Le endpoint sandbox est accessible sur <code className="text-xs bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 rounded">sandbox.aeroassist.com</code>.
+              Base URL : <code className="text-xs bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 rounded">https://api.smartlyassistant.com/api/v1</code>. Toutes les requêtes doivent utiliser HTTPS. Le endpoint sandbox est accessible sur <code className="text-xs bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 rounded">sandbox.smartlyassistant.com</code>.
             </p>
           </div>
           <div className="p-5 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-800">

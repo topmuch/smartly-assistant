@@ -110,9 +110,9 @@ export default function Home() {
 
   // Expose navigateTo globally for footer links
   useEffect(() => {
-    ;(window as unknown as Record<string, unknown>).__aeroassist_navigate = navigateTo
+    ;(window as unknown as Record<string, unknown>).__smartly_navigate = navigateTo
     return () => {
-      delete (window as unknown as Record<string, unknown>).__aeroassist_navigate
+      delete (window as unknown as Record<string, unknown>).__smartly_navigate
     }
   }, [navigateTo])
 

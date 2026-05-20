@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Shield, Cookie, X, ChevronDown, ChevronUp } from 'lucide-react'
 
-const STORAGE_KEY = 'smartly_rgpd_consent'
+const STORAGE_KEY = 'smartly_consent'
 
 interface ConsentPreferences {
   necessary: boolean
