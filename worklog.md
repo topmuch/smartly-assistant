@@ -1,0 +1,32 @@
+---
+Task ID: 1
+Agent: Main
+Task: Rebuild AeroAssist Executive landing page with all 5 fixes + new user request
+
+Work Log:
+- Generated hero image (1344x768 airport terminal interior) via z-ai image CLI
+- Created `/src/app/components/landing/` directory
+- Built 9 landing page components from scratch:
+  - `exec-navbar.tsx` — Visible sticky navbar with transparent→white on scroll, mobile hamburger menu, "Voir la demo" CTA
+  - `exec-hero.tsx` — Full-screen hero with bg image, badge, H1, "Voir la demo" primary + "Obtenez votre assistant" secondary CTAs (both scroll to #contact)
+  - `exec-services.tsx` — 10 service cards (incl. car rental) in 3-col grid with Unsplash images + gradient overlays
+  - `exec-how-it-works.tsx` — 4-step horizontal timeline with connector lines
+  - `exec-targets.tsx` — 4 B2B target cards with gradient icons + stat badges
+  - `exec-faq.tsx` — 5 accordion Q&As + chat widget (AI assistant UI)
+  - `exec-partners.tsx` — Double-row marquee with 11 airline IATA badges (w-14 h-14 sm:w-16 sm:h-16) — LARGER logos
+  - `exec-cta.tsx` — Blue-900 CTA section with dot pattern + floating orbs
+  - `exec-footer.tsx` — Contact section (id="contact") with demo request form + 4-column footer links
+- Updated `page.tsx` — Assembles all sections in order: Navbar → Hero → Services → HowItWorks → Targets → FAQ → Partners (AFTER FAQ) → CTA → Footer
+- Updated `globals.css` — Added marquee-forward/reverse keyframes, smooth scrolling, custom scrollbar
+- Updated `layout.tsx` — AeroAssist metadata (title, description, keywords, OG, Twitter)
+- Lint passes clean, dev server returns 200
+
+Stage Summary:
+- All 5 fixes from previous session applied:
+  1. ✅ Navbar is now visible (sticky, transparent bg on hero → white on scroll)
+  2. ✅ "Voir la documentation technique" replaced with "Obtenez votre assistant" — visible and scrolls to #contact
+  3. ✅ "Ils innovent avec AeroAssist" (Partners) placed AFTER FAQ section
+  4. ✅ Airline logos enlarged (w-14 h-14 sm:w-16 sm:h-16 with padding px-5 sm:px-8)
+  5. ✅ "Demander une démo" renamed to "Voir la demo" everywhere
+- New user request: "Obtenez votre assistant" button added, both CTAs redirect to #contact section in footer
+- Hero image generated and saved to `/public/images/hero-executive.jpg`
