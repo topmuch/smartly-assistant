@@ -12,54 +12,63 @@ const services = [
     title: 'Infos Vols',
     description: 'Suivez vos vols en temps réel : départs, arrivées, portes d\'embarquement, retards et annulations. Notifications instantanées.',
     image: '/images/services/infos-vols.png',
+    page: 'infos-vols',
   },
   {
     icon: ShoppingBag,
     title: 'Duty Free Shop',
     description: 'Parcourez et commandez vos articles duty-free. Parfums, cosmétiques, électronique — livraison à la porte d\'embarquement.',
     image: '/images/services/duty-free.png',
+    page: 'duty-free',
   },
   {
     icon: Car,
     title: 'Location de Voiture',
     description: 'Réservez votre véhicule en un clic parmi 5000+ voitures dans 150+ villes. Livraison directe à l\'aéroport en 15 minutes.',
     image: '/images/services/location-voiture.png',
+    page: 'car-rental',
   },
   {
     icon: Utensils,
     title: 'Restauration',
     description: 'Découvrez les restaurants de l\'aéroport. Commandez en ligne et récupérez votre repas avant l\'embarquement.',
     image: '/images/services/restauration.png',
+    page: 'restauration',
   },
   {
     icon: ArrowRightLeft,
     title: 'Transfert Aéroport',
     description: 'Réservez votre transfert privé ou partagé. Chauffeurs vérifiés, prix fixes, suivi GPS en temps réel.',
     image: '/images/services/transfert-aeroport.png',
+    page: 'transfert',
   },
   {
     icon: Crown,
     title: 'Salon VIP',
     description: 'Accédez aux salons VIP : détente, restauration premium, Wi-Fi et douche avant votre vol. Réservation instantanée.',
     image: '/images/services/salon-vip.png',
+    page: 'salon-vip',
   },
   {
     icon: Hotel,
     title: 'Réservation Hôtel',
     description: 'Trouvez l\'hôtel idéal près de l\'aéroport. 10 000+ établissements vérifiés, meilleurs prix garantis.',
     image: '/images/services/reservation-hotel.png',
+    page: 'hotel',
   },
   {
     icon: MapPin,
     title: 'Tourisme',
     description: 'Explorez les meilleures activités et excursions locales. Guides personnalisés et billets pour les attractions.',
     image: '/images/services/tourisme.png',
+    page: 'tourisme',
   },
   {
     icon: ClipboardCheck,
     title: 'Check-in',
     description: 'Enregistrement automatique par IA. Choisissez votre siège, ajoutez vos bagages et recevez votre carte d\'embarquement.',
     image: '/images/services/checkin.png',
+    page: 'checkin',
   },
 ]
 
@@ -138,7 +147,13 @@ export default function ExecServices() {
                 <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-4">
                   {service.description}
                 </p>
-                <button className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors">
+                <button
+                  onClick={() => {
+                    window.dispatchEvent(new CustomEvent('navigate', { detail: { page: service.page } }))
+                    window.scrollTo({ top: 0 })
+                  }}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors"
+                >
                   En savoir plus
                   <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

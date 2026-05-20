@@ -5,11 +5,11 @@ import { useState } from 'react'
 
 const footerLinks: Record<string, { label: string; page: string }[]> = {
   Produits: [
-    { label: 'Enregistrement IA', page: 'checkin' },
-    { label: 'Suivi Bagages', page: 'baggage' },
-    { label: 'Biométrie', page: 'biometrics' },
-    { label: 'Paiements', page: 'payments' },
+    { label: 'Infos Vols', page: 'infos-vols' },
+    { label: 'Duty Free Shop', page: 'duty-free' },
     { label: 'Location Voiture', page: 'car-rental' },
+    { label: 'Restauration', page: 'restauration' },
+    { label: 'Transfert Aéroport', page: 'transfert' },
   ],
   Entreprise: [
     { label: 'À Propos', page: 'about' },

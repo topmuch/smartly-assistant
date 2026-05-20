@@ -21,6 +21,13 @@ import PageBaggage from './components/pages/products/page-baggage'
 import PageBiometrics from './components/pages/products/page-biometrics'
 import PagePayments from './components/pages/products/page-payments'
 import PageCarRental from './components/pages/products/page-car-rental'
+import PageInfosVols from './components/pages/products/page-infos-vols'
+import PageDutyFree from './components/pages/products/page-duty-free'
+import PageRestauration from './components/pages/products/page-restauration'
+import PageTransfert from './components/pages/products/page-transfert'
+import PageSalonVip from './components/pages/products/page-salon-vip'
+import PageHotel from './components/pages/products/page-hotel'
+import PageTourisme from './components/pages/products/page-tourisme'
 import PageAbout from './components/pages/company/page-about'
 import PageCareers from './components/pages/company/page-careers'
 import PageBlog from './components/pages/company/page-blog'
@@ -39,7 +46,9 @@ import PageGdpr from './components/pages/legal/page-gdpr'
 import PageLicenses from './components/pages/legal/page-licenses'
 import PageLogin from './components/pages/page-login'
 
-export type PageId = 'landing' | 'chat' | 'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
+export type PageId = 'landing' | 'chat' |
+  'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
+  'infos-vols' | 'duty-free' | 'restauration' | 'transfert' | 'salon-vip' | 'hotel' | 'tourisme' |
   'about' | 'careers' | 'blog' | 'press' | 'partners-page' | 'devenir-partenaire' |
   'help' | 'api-docs' | 'status' | 'community' | 'contact-page' |
   'privacy' | 'terms' | 'cookies' | 'gdpr' | 'licenses' | 'login'
@@ -51,6 +60,13 @@ const pageComponents: Record<Exclude<PageId, 'landing'>, React.ComponentType> = 
   'biometrics': PageBiometrics,
   'payments': PagePayments,
   'car-rental': PageCarRental,
+  'infos-vols': PageInfosVols,
+  'duty-free': PageDutyFree,
+  'restauration': PageRestauration,
+  'transfert': PageTransfert,
+  'salon-vip': PageSalonVip,
+  'hotel': PageHotel,
+  'tourisme': PageTourisme,
   'about': PageAbout,
   'careers': PageCareers,
   'blog': PageBlog,
