@@ -5,10 +5,11 @@ import { motion } from 'framer-motion'
 const airlinesRow1 = [
   { name: 'Air France', logo: '/images/partners/air-france.png' },
   { name: 'Royal Air Maroc', logo: '/images/partners/royal-air-maroc.png' },
+  { name: 'Ethiopian Airlines', logo: '/images/partners/ethiopian-airlines.png' },
+  { name: 'Emirates', logo: '/images/partners/emirates.png' },
   { name: 'Air Sénégal', logo: '/images/partners/air-senegal.png' },
   { name: 'Air Algérie', logo: '/images/partners/air-algerie.jpg' },
   { name: 'TAP Air Portugal', logo: '/images/partners/tap-air-portugal.png' },
-  { name: 'Air Côte d\'Ivoire', logo: '/images/partners/air-cote-ivoire.png' },
 ]
 
 const airlinesRow2 = [
@@ -17,6 +18,7 @@ const airlinesRow2 = [
   { name: 'Brussels Airlines', logo: '/images/partners/brussels-airlines.png' },
   { name: 'Air Côte d\'Ivoire', logo: '/images/partners/air-cote-ivoire.png' },
   { name: 'Royal Air Maroc', logo: '/images/partners/royal-air-maroc.png' },
+  { name: 'Air Sénégal', logo: '/images/partners/air-senegal.png' },
 ]
 
 export default function ExecPartners() {
