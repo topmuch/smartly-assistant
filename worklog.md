@@ -57,3 +57,34 @@ Stage Summary:
 - 4 blocks with detailed content (Aéroports Régionaux, Compagnies Aériennes, Gestionnaires de Terminaux, Agences Corporate)
 - Dark mode toggle (🌙/☀️) fully functional in navbar
 - All components updated with dark: variants for proper dark mode support
+
+---
+Task ID: 3
+Agent: Main
+Task: Redesign Hero section for B2B decision-maker positioning
+
+Work Log:
+- Replaced hero image with Unsplash corporate airport photo (photo-1530521954074-e64f6810b32d)
+- Complete hero redesign following Option 3 "Hero B2B Standard" (Stripe/Vercel/Twilio style):
+  - Split layout: text left + mockup right (lg:grid-cols-2)
+  - Corporate blue gradient overlay (from-blue-950/92 via-blue-900/75 to-blue-800/35) for WCAG AA contrast
+  - Updated H1: "Offrez à votre aéroport le cerveau opérationnel de demain"
+  - Updated subheading: B2B infrastructure messaging (80% automation, ROI, 2-weeks deployment)
+  - New badge: "Solution Infrastructure Aéroportuaire"
+- Built floating WhatsApp/IA chat mockup (right side, desktop only):
+  - WhatsApp-dark theme chat interface with 4 animated messages
+  - Bot responses showing flight info, gate change, lounge access
+  - Typing indicator animation
+  - Send button + input field
+  - 3 floating badges: "Réponse en <2s", "12 langues", "ISO 27001"
+  - Emerald-green gradient header with bot icon and online status
+  - Glassmorphism container with blur + border
+- Removed particle animation, replaced with subtle network grid pattern + light orbs
+- Dark mode bottom gradient preserved
+- Lint passes clean, dev server returns 200
+
+Stage Summary:
+- Hero now positioned as B2B SaaS decision-maker focused
+- Left: persuasive copy + CTAs (Voir la demo + Obtenez votre assistant)
+- Right: live WhatsApp mockup demonstrating AI assistant capability
+- Professional, corporate aesthetic matching Stripe/Vercel/Twilio standards
