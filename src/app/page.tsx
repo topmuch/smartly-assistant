@@ -37,11 +37,12 @@ import PageTerms from './components/pages/legal/page-terms'
 import PageCookies from './components/pages/legal/page-cookies'
 import PageGdpr from './components/pages/legal/page-gdpr'
 import PageLicenses from './components/pages/legal/page-licenses'
+import PageLogin from './components/pages/page-login'
 
 export type PageId = 'landing' | 'chat' | 'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
   'about' | 'careers' | 'blog' | 'press' | 'partners-page' | 'devenir-partenaire' |
   'help' | 'api-docs' | 'status' | 'community' | 'contact-page' |
-  'privacy' | 'terms' | 'cookies' | 'gdpr' | 'licenses'
+  'privacy' | 'terms' | 'cookies' | 'gdpr' | 'licenses' | 'login'
 
 const pageComponents: Record<Exclude<PageId, 'landing'>, React.ComponentType> = {
   'chat': ChatDemo,
@@ -66,6 +67,7 @@ const pageComponents: Record<Exclude<PageId, 'landing'>, React.ComponentType> = 
   'cookies': PageCookies,
   'gdpr': PageGdpr,
   'licenses': PageLicenses,
+  'login': PageLogin,
 }
 
 export default function Home() {

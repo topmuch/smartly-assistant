@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useSyncExternalStore } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Plane, Menu, X, Sun, Moon } from 'lucide-react'
+import { Plane, Menu, X, Sun, Moon, LogIn } from 'lucide-react'
 import { useTheme } from 'next-themes'
 
 const navLinks = [
@@ -37,6 +37,12 @@ export default function ExecNavbar() {
   const goToDemo = () => {
     setMobileOpen(false)
     window.dispatchEvent(new CustomEvent('navigate', { detail: { page: 'chat' } }))
+    window.scrollTo({ top: 0 })
+  }
+
+  const goToLogin = () => {
+    setMobileOpen(false)
+    window.dispatchEvent(new CustomEvent('navigate', { detail: { page: 'login' } }))
     window.scrollTo({ top: 0 })
   }
 
@@ -101,6 +107,14 @@ export default function ExecNavbar() {
             )}
 
             <button
+              onClick={goToLogin}
+              className="hidden sm:inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/25 text-white px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/20 transition-all hover:-translate-y-0.5"
+            >
+              <LogIn className="w-4 h-4" />
+              Connexion
+            </button>
+
+            <button
               onClick={goToDemo}
               className="hidden sm:inline-flex items-center gap-2 bg-blue-900 text-white px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-blue-800 transition-all shadow-lg shadow-blue-900/20 hover:shadow-blue-900/40 hover:-translate-y-0.5"
             >
@@ -139,8 +153,15 @@ export default function ExecNavbar() {
                 </button>
               ))}
               <button
+                onClick={goToLogin}
+                className="w-full flex items-center gap-2 mt-2 text-left px-4 py-3 rounded-xl text-slate-700 dark:text-slate-300 hover:text-blue-900 dark:hover:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/20 font-medium transition-all"
+              >
+                <LogIn className="w-4 h-4" />
+                Connexion
+              </button>
+              <button
                 onClick={goToDemo}
-                className="w-full mt-2 bg-blue-900 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-blue-800 transition-all"
+                className="w-full mt-1 bg-blue-900 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-blue-800 transition-all"
               >
                 Voir la demo
               </button>
