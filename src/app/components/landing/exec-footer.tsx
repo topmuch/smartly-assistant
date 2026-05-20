@@ -17,6 +17,7 @@ const footerLinks: Record<string, { label: string; page: string }[]> = {
     { label: 'Blog', page: 'blog' },
     { label: 'Presse', page: 'press' },
     { label: 'Partenaires', page: 'partners-page' },
+    { label: 'Devenir Partenaire', page: 'devenir-partenaire' },
   ],
   Support: [
     { label: "Centre d'aide", page: 'help' },

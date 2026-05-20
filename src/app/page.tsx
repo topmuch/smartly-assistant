@@ -25,6 +25,7 @@ import PageCareers from './components/pages/company/page-careers'
 import PageBlog from './components/pages/company/page-blog'
 import PagePress from './components/pages/company/page-press'
 import PagePartnersPage from './components/pages/company/page-partners'
+import PageDevenirPartenaire from './components/pages/company/page-devenir-partenaire'
 import PageHelp from './components/pages/support/page-help'
 import PageApiDocs from './components/pages/support/page-api-docs'
 import PageStatus from './components/pages/support/page-status'
@@ -37,7 +38,7 @@ import PageGdpr from './components/pages/legal/page-gdpr'
 import PageLicenses from './components/pages/legal/page-licenses'
 
 export type PageId = 'landing' | 'chat' | 'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
-  'about' | 'careers' | 'blog' | 'press' | 'partners-page' |
+  'about' | 'careers' | 'blog' | 'press' | 'partners-page' | 'devenir-partenaire' |
   'help' | 'api-docs' | 'status' | 'community' | 'contact-page' |
   'privacy' | 'terms' | 'cookies' | 'gdpr' | 'licenses'
 
@@ -53,6 +54,7 @@ const pageComponents: Record<Exclude<PageId, 'landing'>, React.ComponentType> = 
   'blog': PageBlog,
   'press': PagePress,
   'partners-page': PagePartnersPage,
+  'devenir-partenaire': PageDevenirPartenaire,
   'help': PageHelp,
   'api-docs': PageApiDocs,
   'status': PageStatus,
