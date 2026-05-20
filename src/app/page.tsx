@@ -11,6 +11,7 @@ import ExecFAQ from './components/landing/exec-faq'
 import ExecPartners from './components/landing/exec-partners'
 import ExecCTA from './components/landing/exec-cta'
 import ExecFooter from './components/landing/exec-footer'
+import WhatsAppButton from './components/landing/whatsapp-button'
 import ChatDemo from './components/landing/chat-demo'
 
 // Sub-pages
@@ -119,6 +120,7 @@ export default function Home() {
       <ExecPartners />
       <ExecCTA />
       <ExecFooter />
+      <WhatsAppButton />
     </main>
   )
 }
