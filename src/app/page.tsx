@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import ExecNavbar from './components/landing/exec-navbar'
 import ExecHero from './components/landing/exec-hero'
+import ServiceMarquee from './components/landing/service-marquee'
 import ExecServices from './components/landing/exec-services'
 import ExecHowItWorks from './components/landing/exec-how-it-works'
 import ExecTargets from './components/landing/exec-targets'
@@ -134,6 +135,7 @@ export default function Home() {
     <main className="min-h-screen">
       <ExecNavbar />
       <ExecHero />
+      <ServiceMarquee />
       <ExecServices />
       <ExecHowItWorks />
       <ExecTargets />
