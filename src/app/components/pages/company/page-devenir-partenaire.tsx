@@ -520,7 +520,7 @@ export default function PageDevenirPartenaire() {
                   </div>
                   <div>
                     <p className="text-xs text-slate-500 dark:text-slate-400">Email</p>
-                    <p className="text-sm font-medium text-slate-900 dark:text-white">partenariats@smartlyassistant.pro</p>
+                    <p className="text-sm font-medium text-slate-900 dark:text-white">info@smartlyassistant.pro</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
