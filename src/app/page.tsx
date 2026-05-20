@@ -1,5 +1,7 @@
 'use client'
 
+import { useState, useEffect, useCallback } from 'react'
+import { AnimatePresence } from 'framer-motion'
 import ExecNavbar from './components/landing/exec-navbar'
 import ExecHero from './components/landing/exec-hero'
 import ExecServices from './components/landing/exec-services'
@@ -10,7 +12,100 @@ import ExecPartners from './components/landing/exec-partners'
 import ExecCTA from './components/landing/exec-cta'
 import ExecFooter from './components/landing/exec-footer'
 
+// Sub-pages
+import PageCheckin from './components/pages/products/page-checkin'
+import PageBaggage from './components/pages/products/page-baggage'
+import PageBiometrics from './components/pages/products/page-biometrics'
+import PagePayments from './components/pages/products/page-payments'
+import PageCarRental from './components/pages/products/page-car-rental'
+import PageAbout from './components/pages/company/page-about'
+import PageCareers from './components/pages/company/page-careers'
+import PageBlog from './components/pages/company/page-blog'
+import PagePress from './components/pages/company/page-press'
+import PagePartnersPage from './components/pages/company/page-partners'
+import PageHelp from './components/pages/support/page-help'
+import PageApiDocs from './components/pages/support/page-api-docs'
+import PageStatus from './components/pages/support/page-status'
+import PageCommunity from './components/pages/support/page-community'
+import PageContactPage from './components/pages/support/page-contact-page'
+import PagePrivacy from './components/pages/legal/page-privacy'
+import PageTerms from './components/pages/legal/page-terms'
+import PageCookies from './components/pages/legal/page-cookies'
+import PageGdpr from './components/pages/legal/page-gdpr'
+import PageLicenses from './components/pages/legal/page-licenses'
+
+export type PageId = 'landing' | 'checkin' | 'baggage' | 'biometrics' | 'payments' | 'car-rental' |
+  'about' | 'careers' | 'blog' | 'press' | 'partners-page' |
+  'help' | 'api-docs' | 'status' | 'community' | 'contact-page' |
+  'privacy' | 'terms' | 'cookies' | 'gdpr' | 'licenses'
+
+const pageComponents: Record<Exclude<PageId, 'landing'>, React.ComponentType> = {
+  'checkin': PageCheckin,
+  'baggage': PageBaggage,
+  'biometrics': PageBiometrics,
+  'payments': PagePayments,
+  'car-rental': PageCarRental,
+  'about': PageAbout,
+  'careers': PageCareers,
+  'blog': PageBlog,
+  'press': PagePress,
+  'partners-page': PagePartnersPage,
+  'help': PageHelp,
+  'api-docs': PageApiDocs,
+  'status': PageStatus,
+  'community': PageCommunity,
+  'contact-page': PageContactPage,
+  'privacy': PagePrivacy,
+  'terms': PageTerms,
+  'cookies': PageCookies,
+  'gdpr': PageGdpr,
+  'licenses': PageLicenses,
+}
+
 export default function Home() {
+  const [currentPage, setCurrentPage] = useState<PageId>('landing')
+
+  // Listen for custom navigate events from sub-pages
+  useEffect(() => {
+    const handler = (e: Event) => {
+      const customEvent = e as CustomEvent<{ page: PageId }>
+      if (customEvent.detail?.page) {
+        setCurrentPage(customEvent.detail.page)
+        window.scrollTo({ top: 0 })
+      }
+    }
+    window.addEventListener('navigate', handler)
+    return () => window.removeEventListener('navigate', handler)
+  }, [])
+
+  const navigateTo = useCallback((page: PageId) => {
+    setCurrentPage(page)
+    window.scrollTo({ top: 0 })
+  }, [])
+
+  // Expose navigateTo globally for footer links
+  useEffect(() => {
+    ;(window as unknown as Record<string, unknown>).__aeroassist_navigate = navigateTo
+    return () => {
+      delete (window as unknown as Record<string, unknown>).__aeroassist_navigate
+    }
+  }, [navigateTo])
+
+  // Render sub-page
+  if (currentPage !== 'landing') {
+    const PageComponent = pageComponents[currentPage]
+    if (PageComponent) {
+      return (
+        <main className="min-h-screen">
+          <AnimatePresence mode="wait">
+            <PageComponent key={currentPage} />
+          </AnimatePresence>
+        </main>
+      )
+    }
+  }
+
+  // Render landing page
   return (
     <main className="min-h-screen">
       <ExecNavbar />

@@ -3,34 +3,34 @@
 import { Plane, Mail, Phone, MapPin, ArrowRight } from 'lucide-react'
 import { useState } from 'react'
 
-const footerLinks = {
+const footerLinks: Record<string, { label: string; page: string }[]> = {
   Produits: [
-    'Enregistrement IA',
-    'Suivi Bagages',
-    'Biométrie',
-    'Paiements',
-    'Location Voiture',
+    { label: 'Enregistrement IA', page: 'checkin' },
+    { label: 'Suivi Bagages', page: 'baggage' },
+    { label: 'Biométrie', page: 'biometrics' },
+    { label: 'Paiements', page: 'payments' },
+    { label: 'Location Voiture', page: 'car-rental' },
   ],
   Entreprise: [
-    'À Propos',
-    'Carrières',
-    'Blog',
-    'Presse',
-    'Partenaires',
+    { label: 'À Propos', page: 'about' },
+    { label: 'Carrières', page: 'careers' },
+    { label: 'Blog', page: 'blog' },
+    { label: 'Presse', page: 'press' },
+    { label: 'Partenaires', page: 'partners-page' },
   ],
   Support: [
-    'Centre d\'aide',
-    'Documentation API',
-    'Statut des services',
-    'Communauté',
-    'Contact',
+    { label: "Centre d'aide", page: 'help' },
+    { label: 'Documentation API', page: 'api-docs' },
+    { label: 'Statut des services', page: 'status' },
+    { label: 'Communauté', page: 'community' },
+    { label: 'Contact', page: 'contact-page' },
   ],
   Legal: [
-    'Confidentialité',
-    'Conditions d\'utilisation',
-    'Cookies',
-    'RGPD',
-    'Licences',
+    { label: 'Confidentialité', page: 'privacy' },
+    { label: "Conditions d'utilisation", page: 'terms' },
+    { label: 'Cookies', page: 'cookies' },
+    { label: 'RGPD', page: 'gdpr' },
+    { label: 'Licences', page: 'licenses' },
   ],
 }
 
@@ -40,6 +40,10 @@ export default function ExecFooter() {
   const scrollToContact = (e: React.MouseEvent) => {
     e.preventDefault()
     window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const navigateTo = (page: string) => {
+    window.dispatchEvent(new CustomEvent('navigate', { detail: { page } }))
   }
 
   return (
@@ -160,14 +164,13 @@ export default function ExecFooter() {
               <h4 className="font-semibold text-white mb-4 text-sm">{title}</h4>
               <ul className="space-y-2.5">
                 {links.map((link) => (
-                  <li key={link}>
-                    <a
-                      href="#"
-                      onClick={(e) => e.preventDefault()}
+                  <li key={link.page}>
+                    <button
+                      onClick={() => navigateTo(link.page)}
                       className="text-sm text-slate-400 hover:text-white transition-colors"
                     >
-                      {link}
-                    </a>
+                      {link.label}
+                    </button>
                   </li>
                 ))}
               </ul>
