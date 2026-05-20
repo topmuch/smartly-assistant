@@ -23,11 +23,6 @@ const chatMessages = [
 ]
 
 export default function ExecHero() {
-  const scrollToContact = () => {
-    const el = document.querySelector('#contact')
-    if (el) el.scrollIntoView({ behavior: 'smooth' })
-  }
-
   const goToDemo = () => {
     window.dispatchEvent(new CustomEvent('navigate', { detail: { page: 'chat' } }))
     window.scrollTo({ top: 0 })
@@ -108,7 +103,10 @@ export default function ExecHero() {
               </button>
 
               <button
-                onClick={scrollToContact}
+                onClick={() => {
+                  window.dispatchEvent(new CustomEvent('navigate', { detail: { page: 'devenir-partenaire' } }))
+                  window.scrollTo({ top: 0 })
+                }}
                 className="group inline-flex items-center justify-center gap-2.5 bg-white/10 backdrop-blur-md border border-white/25 text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-base sm:text-lg font-semibold hover:bg-white/20 transition-all hover:-translate-y-0.5"
               >
                 <Play className="w-5 h-5" />
