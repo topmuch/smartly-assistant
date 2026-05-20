@@ -31,29 +31,29 @@ const featuredArticle = {
   date: '12 Février 2024',
   title: 'La startup sénégalaise qui réinvente l\'aéroport en Afrique',
   excerpt:
-    "AeroAssist, fondée à Dakar en 2021, a conquis plus de 150 aéroports en trois ans grâce à une plateforme d'IA qui automatise l'assistance voyageurs. Entretien avec sa fondatrice Aminata Diallo sur ses ambitions continentales.",
+    "Smartly Assistant, fondée à Dakar en 2021, a conquis plus de 150 aéroports en trois ans grâce à une plateforme d'IA qui automatise l'assistance voyageurs. Entretien avec sa fondatrice Aminata Diallo sur ses ambitions continentales.",
 }
 
 const pressCoverage = [
   {
     outlet: 'Jeune Afrique',
-    quote: "AeroAssist lève 12M$ pour accélérer son déploiement à travers le continent africain. La startup sénégalaise confirme son rôle de leader tech dans l'aviation.",
+    quote: "Smartly Assistant lève 12M$ pour accélérer son déploiement à travers le continent africain. La startup sénégalaise confirme son rôle de leader tech dans l'aviation.",
   },
   {
     outlet: 'Africa Business Communities',
-    quote: "Avec 2 millions de passagers assistés, AeroAssist démontre que l'IA africaine peut rivaliser avec les solutions occidentales sur le marché mondial.",
+    quote: "Avec 2 millions de passagers assistés, Smartly Assistant démontre que l'IA africaine peut rivaliser avec les solutions occidentales sur le marché mondial.",
   },
   {
     outlet: 'TechCrunch Africa',
-    quote: "L'approche d'AeroAssist est unique : au lieu de copier les modèles occidentaux, ils ont construit une solution pensée pour les réalités africaines dès le premier jour.",
+    quote: "L'approche d'Smartly Assistant est unique : au lieu de copier les modèles occidentaux, ils ont construit une solution pensée pour les réalités africaines dès le premier jour.",
   },
   {
     outlet: 'RFI Afrique',
-    quote: "L'aéroport de Dakar est devenu un showcase technologique grâce à AeroAssist. Les voyageurs saluent un service plus rapide et plus disponible.",
+    quote: "L'aéroport de Dakar est devenu un showcase technologique grâce à Smartly Assistant. Les voyageurs saluent un service plus rapide et plus disponible.",
   },
   {
     outlet: 'The Africa Report',
-    quote: "AeroAssist figure parmi les 50 startups africaines les plus prometteuses de 2024. Son modèle B2B séduit les investisseurs internationaux.",
+    quote: "Smartly Assistant figure parmi les 50 startups africaines les plus prometteuses de 2024. Son modèle B2B séduit les investisseurs internationaux.",
   },
 ]
 
@@ -84,7 +84,7 @@ export default function PagePress() {
   return (
     <PageShell
       title="Presse"
-      subtitle="AeroAssist dans les médias."
+      subtitle="Smartly Assistant dans les médias."
       badge="Entreprise"
       badgeColor="bg-rose-600"
     >
@@ -155,7 +155,7 @@ export default function PagePress() {
           </span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-8">
-          Kit de Presse AeroAssist
+          Kit de Presse Smartly Assistant
         </h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {pressKitItems.map((item) => (

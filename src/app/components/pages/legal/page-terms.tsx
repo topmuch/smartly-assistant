@@ -31,18 +31,18 @@ export default function TermsPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              En accédant ou en utilisant les services proposés par AeroAssist SAS (&ldquo;AeroAssist&rdquo;,
+              En accédant ou en utilisant les services proposés par Smartly Assistant SAS (&ldquo;Smartly Assistant&rdquo;,
               &ldquo;nous&rdquo;, &ldquo;notre&rdquo;), vous acceptez d&apos;être lié par les présentes
               Conditions d&apos;Utilisation (&ldquo;CGU&rdquo;). Si vous n&apos;acceptez pas ces conditions,
               veuillez cesser immédiatement toute utilisation de nos services.
             </p>
             <p>
               Ces CGU constituent un accord juridique entre vous (&ldquo;l&apos;Utilisateur&rdquo;, &ldquo;vous&rdquo;)
-              et AeroAssist SAS, société immatriculée au RCS de Paris sous le numéro XXX XXX XXX, dont
+              et Smartly Assistant SAS, société immatriculée au RCS de Paris sous le numéro XXX XXX XXX, dont
               le siège social est situé au 15 Rue de la Paix, 75002 Paris, France.
             </p>
             <p>
-              AeroAssist se réserve le droit de modifier ces CGU à tout moment. Les modifications
+              Smartly Assistant se réserve le droit de modifier ces CGU à tout moment. Les modifications
               prennent effet dès leur publication sur notre plateforme. Votre utilisation continue des
               services après la publication des modifications constitue votre acceptation des CGU révisées.
             </p>
@@ -64,7 +64,7 @@ export default function TermsPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              AeroAssist propose une plateforme d&apos;assistance voyageurs basée sur l&apos;intelligence
+              Smartly Assistant propose une plateforme d&apos;assistance voyageurs basée sur l&apos;intelligence
               artificielle, destinée aux opérateurs aéroportuaires et aux compagnies aériennes.
               Nos services comprennent notamment :
             </p>
@@ -78,7 +78,7 @@ export default function TermsPage() {
             </ul>
             <p>
               Les fonctionnalités spécifiques, les niveaux de service et les tarifs applicables sont
-              définis dans le contrat de service individuel conclu entre AeroAssist et le client.
+              définis dans le contrat de service individuel conclu entre Smartly Assistant et le client.
               Les présentes CGU s&apos;appliquent en complément de ce contrat.
             </p>
           </div>
@@ -99,16 +99,16 @@ export default function TermsPage() {
               <li>Fournir des informations exactes, complètes et à jour</li>
               <li>Ne pas utiliser une identité usurpée ou des informations appartenant à un tiers</li>
               <li>Maintenir la confidentialité de vos identifiants de connexion</li>
-              <li>Notifier immédiatement AeroAssist de toute utilisation non autorisée de votre compte</li>
+              <li>Notifier immédiatement Smartly Assistant de toute utilisation non autorisée de votre compte</li>
               <li>Ne pas créer de comptes multiples sans autorisation préalable</li>
             </ul>
             <p>
               Vous êtes seul responsable de toutes les activités réalisées à partir de votre compte.
-              AeroAssist ne saurait être tenu responsable des dommages résultant d&apos;une utilisation
+              Smartly Assistant ne saurait être tenu responsable des dommages résultant d&apos;une utilisation
               non autorisée de votre compte due à votre négligence.
             </p>
             <p>
-              AeroAssist se réserve le droit de suspendre ou de résilier tout compte en cas de
+              Smartly Assistant se réserve le droit de suspendre ou de résilier tout compte en cas de
               violation des présentes CGU, d&apos;activité suspecte ou d&apos;inactivité prolongée
               (supérieure à 12 mois) après notification préalable.
             </p>
@@ -134,11 +134,11 @@ export default function TermsPage() {
               <li>Extraire, scraper ou collecter massivement des données via nos services</li>
               <li>Contourner les restrictions d&apos;accès ou les limites d&apos;utilisation</li>
               <li>Utiliser les services pour de l&apos;ingénierie inverse de nos algorithmes d&apos;IA</li>
-              <li>Se faire passer pour AeroAssist ou un de ses partenaires</li>
+              <li>Se faire passer pour Smartly Assistant ou un de ses partenaires</li>
             </ul>
             <p>
               Toute violation de ces règles pourra entraîner la suspension immédiate de votre accès,
-              sans préjudice de toute autre action légale qu&apos;AeroAssist jugerait nécessaire.
+              sans préjudice de toute autre action légale qu&apos;Smartly Assistant jugerait nécessaire.
             </p>
           </div>
         </section>
@@ -153,7 +153,7 @@ export default function TermsPage() {
             <p>
               L&apos;ensemble des contenus, fonctionnalités, designs, logos, marques, textes, graphismes,
               logiciels, modèles d&apos;IA et toute autre création originale mis à disposition via les
-              services sont la propriété exclusive d&apos;AeroAssist ou de ses concédants de licence.
+              services sont la propriété exclusive d&apos;Smartly Assistant ou de ses concédants de licence.
             </p>
             <p>
               Les présentes CGU ne vous accordent qu&apos;un droit limité, non exclusif, non transférable
@@ -164,7 +164,7 @@ export default function TermsPage() {
             <p>
               Vous vous interdisez de reproduire, distribuer, modifier, adapter, créer des œuvres
               dérivées, vendre ou exploiter commercialement tout ou partie des services sans
-              l&apos;autorisation écrite préalable d&apos;AeroAssist.
+              l&apos;autorisation écrite préalable d&apos;Smartly Assistant.
             </p>
           </div>
         </section>
@@ -177,9 +177,9 @@ export default function TermsPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              AeroAssist fournit ses services &ldquo;en l&apos;état&rdquo; (&ldquo;as is&rdquo;) et
+              Smartly Assistant fournit ses services &ldquo;en l&apos;état&rdquo; (&ldquo;as is&rdquo;) et
               &ldquo;selon disponibilité&rdquo;. Sous réserve des dispositions légales impératives,
-              AeroAssist ne garantit pas que :
+              Smartly Assistant ne garantit pas que :
             </p>
             <ul className="space-y-2 ml-4 list-disc list-outside">
               <li>Les services seront disponibles de manière ininterrompue, sécurisée ou sans erreur</li>
@@ -188,13 +188,13 @@ export default function TermsPage() {
               <li>Les services répondront parfaitement à vos besoins spécifiques</li>
             </ul>
             <p>
-              AeroAssist ne saurait être tenu responsable des dommages indirects, accessoires,
+              Smartly Assistant ne saurait être tenu responsable des dommages indirects, accessoires,
               spéciaux, consécutifs ou punitifs, y compris mais sans s&apos;y limiter, la perte de
               données, de revenus ou d&apos;opportunités commerciales, résultant de l&apos;utilisation
               ou de l&apos;impossibilité d&apos;utiliser nos services.
             </p>
             <p>
-              La responsabilité totale d&apos;AeroAssist est limitée au montant effectivement payé par
+              La responsabilité totale d&apos;Smartly Assistant est limitée au montant effectivement payé par
               le client au titre des services concernés au cours des 12 derniers mois précédant
               l&apos;événement générateur de responsabilité.
             </p>
@@ -209,7 +209,7 @@ export default function TermsPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              Vous acceptez d&apos;indemniser, défendre et dégager de toute responsabilité AeroAssist,
+              Vous acceptez d&apos;indemniser, défendre et dégager de toute responsabilité Smartly Assistant,
               ses dirigeants, employés, affiliés et partenaires pour toute réclamation, action en
               justice, dommage, perte, coût ou dépense (y compris les honoraires d&apos;avocats)
               découlant de :
@@ -221,7 +221,7 @@ export default function TermsPage() {
               <li>Votre non-respect des lois et réglementations applicables</li>
             </ul>
             <p>
-              AeroAssist vous informera promptement de toute réclamation et vous accordera le contrôle
+              Smartly Assistant vous informera promptement de toute réclamation et vous accordera le contrôle
               de la défense, sous réserve de votre droit de participer à celle-ci à vos propres frais.
             </p>
           </div>
@@ -236,7 +236,7 @@ export default function TermsPage() {
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
               Vous pouvez résilier votre accès aux services à tout moment en nous adressant un
-              préavis écrit de 30 jours. AeroAssist peut résilier les présentes CGU dans les cas suivants :
+              préavis écrit de 30 jours. Smartly Assistant peut résilier les présentes CGU dans les cas suivants :
             </p>
             <ul className="space-y-2 ml-4 list-disc list-outside">
               <li>
@@ -268,7 +268,7 @@ export default function TermsPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              AeroAssist se réserve le droit de modifier les présentes CGU à tout moment. Les
+              Smartly Assistant se réserve le droit de modifier les présentes CGU à tout moment. Les
               modifications seront notifiées aux utilisateurs par :
             </p>
             <ul className="space-y-2 ml-4 list-disc list-outside">
@@ -282,7 +282,7 @@ export default function TermsPage() {
               résiliation de votre compte dans les 30 jours suivant la notification.
             </p>
             <p>
-              AeroAssist s&apos;efforcera de maintenir un historique des versions précédentes des CGU
+              Smartly Assistant s&apos;efforcera de maintenir un historique des versions précédentes des CGU
               et de les rendre accessibles sur demande.
             </p>
           </div>

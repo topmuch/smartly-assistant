@@ -6,20 +6,20 @@ import { ChevronDown, MessageCircle, X, Send } from 'lucide-react'
 
 const faqs = [
   {
-    question: 'Comment fonctionne AeroAssist ?',
-    answer: 'AeroAssist utilise l\'intelligence artificielle pour automatiser chaque étape du voyage aéroportuaire. De l\'enregistrement au débarquement, notre plateforme connecte tous les services en une seule interface intuitive.',
+    question: 'Comment fonctionne Smartly Assistant ?',
+    answer: 'Smartly Assistant utilise l\'intelligence artificielle pour automatiser chaque étape du voyage aéroportuaire. De l\'enregistrement au débarquement, notre plateforme connecte tous les services en une seule interface intuitive.',
   },
   {
-    question: 'Dans quels aéroports AeroAssist est-il disponible ?',
-    answer: 'AeroAssist est opérationnel dans plus de 150 aéroports à travers l\'Afrique, couvrant les hubs majeurs de Dakar, Abidjan, Lagos, Nairobi, Addis-Abeba, Johannesburg, Le Caire, Casablanca et bien d\'autres.',
+    question: 'Dans quels aéroports Smartly Assistant est-il disponible ?',
+    answer: 'Smartly Assistant est opérationnel dans plus de 150 aéroports à travers l\'Afrique, couvrant les hubs majeurs de Dakar, Abidjan, Lagos, Nairobi, Addis-Abeba, Johannesburg, Le Caire, Casablanca et bien d\'autres.',
   },
   {
-    question: 'Comment intégrer AeroAssist à nos systèmes existants ?',
+    question: 'Comment intégrer Smartly Assistant à nos systèmes existants ?',
     answer: 'Nous proposons une API REST complète et des SDK pour les principaux langages de programmation. Notre équipe technique accompagne chaque partenaire pour une intégration fluide en moins de 2 semaines.',
   },
   {
     question: 'Quelles garanties de sécurité sont offertes ?',
-    answer: 'AeroAssist est certifié ISO 27001 et conforme aux normes IATA. Nous utilisons un chiffrement AES-256 de bout en bout et notre système biométrique respecte les réglementations RGPD et les lois locales de protection des données.',
+    answer: 'Smartly Assistant est certifié ISO 27001 et conforme aux normes IATA. Nous utilisons un chiffrement AES-256 de bout en bout et notre système biométrique respecte les réglementations RGPD et les lois locales de protection des données.',
   },
   {
     question: 'Quels sont les modèles de tarification ?',
@@ -123,7 +123,7 @@ export default function ExecFAQ() {
                   <MessageCircle className="w-5 h-5 text-white" />
                 </div>
                 <div>
-                  <p className="text-white font-semibold text-sm">Assistant AeroAssist</p>
+                  <p className="text-white font-semibold text-sm">Assistant Smartly Assistant</p>
                   <div className="flex items-center gap-1.5">
                     <span className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />
                     <span className="text-blue-200 text-xs">En ligne</span>
@@ -138,7 +138,7 @@ export default function ExecFAQ() {
                     <span className="text-white text-xs font-bold">AI</span>
                   </div>
                   <div className="bg-white dark:bg-slate-700 rounded-2xl rounded-tl-sm px-4 py-3 text-sm text-slate-700 dark:text-slate-200 shadow-sm border border-slate-100 dark:border-slate-600 max-w-[80%]">
-                    Bonjour ! 👋 Je suis l&apos;assistant AeroAssist. Comment puis-je vous aider aujourd&apos;hui ?
+                    Bonjour ! 👋 Je suis l&apos;assistant Smartly Assistant. Comment puis-je vous aider aujourd&apos;hui ?
                   </div>
                 </div>
               </div>

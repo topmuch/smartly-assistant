@@ -15,7 +15,7 @@ const initialMessages: Message[] = [
   {
     id: 1,
     role: 'bot',
-    text: '👋 Bienvenue sur AeroAssist AI ! Je suis votre assistant voyage intelligent. Comment puis-je vous aider aujourd\'hui ?',
+    text: '👋 Bienvenue sur Smartly Assistant AI ! Je suis votre assistant voyage intelligent. Comment puis-je vous aider aujourd\'hui ?',
     timestamp: '09:00',
   },
   {
@@ -151,7 +151,7 @@ export default function ChatDemo() {
           <Bot className="w-5 h-5 text-white" />
         </div>
         <div className="flex-1 min-w-0">
-          <p className="text-white font-bold text-sm sm:text-base">AeroAssist AI</p>
+          <p className="text-white font-bold text-sm sm:text-base">Smartly Assistant AI</p>
           <div className="flex items-center gap-1.5">
             <span className="w-2 h-2 bg-emerald-200 rounded-full animate-pulse" />
             <span className="text-emerald-100 text-xs">En ligne • Démo interactive</span>

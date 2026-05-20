@@ -68,11 +68,11 @@ const categories = [
 ]
 
 const popularArticles = [
-  'Comment créer mon compte AeroAssist en 3 étapes ?',
+  'Comment créer mon compte Smartly Assistant en 3 étapes ?',
   'Guide complet de l\'enregistrement en ligne',
   'Quelles sont les conditions de bagages cabine ?',
   'Comment demander un remboursement ?',
-  'Utiliser l\'API AeroAssist pour la première fois',
+  'Utiliser l\'API Smartly Assistant pour la première fois',
 ]
 
 export default function PageHelp() {

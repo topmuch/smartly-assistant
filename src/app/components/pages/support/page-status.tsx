@@ -81,7 +81,7 @@ export default function PageStatus() {
   return (
     <PageShell
       title="Statut des services"
-      subtitle="Surveillance en temps réel de la plateforme AeroAssist."
+      subtitle="Surveillance en temps réel de la plateforme Smartly Assistant."
       badge="Support"
       badgeColor="bg-amber-600"
     >

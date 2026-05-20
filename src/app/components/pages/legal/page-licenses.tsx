@@ -100,22 +100,22 @@ export default function LicensesPage() {
   return (
     <PageShell
       title="Licences et Open Source"
-      subtitle="Logiciels et licences utilisés par la plateforme AeroAssist."
+      subtitle="Logiciels et licences utilisés par la plateforme Smartly Assistant."
       badge="Legal"
       badgeColor="bg-slate-600"
     >
       <div className="max-w-4xl mx-auto space-y-10">
-        {/* 1. Licence AeroAssist */}
+        {/* 1. Licence Smartly Assistant */}
         <section>
           <h2 className="text-xl font-semibold text-slate-900 dark:text-white mb-4 flex items-center gap-2">
             <FileCode2 className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-            1. Licence AeroAssist
+            1. Licence Smartly Assistant
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              La plateforme AeroAssist est un service logiciel propriétaire proposé sous forme de SaaS
+              La plateforme Smartly Assistant est un service logiciel propriétaire proposé sous forme de SaaS
               (Software as a Service). L&apos;utilisation de la plateforme est régie par le contrat de
-              licence conclu entre AeroAssist SAS et le client, en complément des Conditions
+              licence conclu entre Smartly Assistant SAS et le client, en complément des Conditions
               Générales d&apos;Utilisation.
             </p>
 
@@ -124,7 +124,7 @@ export default function LicensesPage() {
                 Nature de la licence
               </h3>
               <p>
-                AeroAssist accorde au client un droit non exclusif, non transférable, limité et
+                Smartly Assistant accorde au client un droit non exclusif, non transférable, limité et
                 révocable d&apos;utiliser la plateforme via internet, conformément aux termes du contrat
                 de service. Cette licence est accordée pour la durée du contrat et se renouvelle
                 tacitement sauf résiliation selon les modalités prévues.
@@ -148,7 +148,7 @@ export default function LicensesPage() {
               <h3 className="text-base font-medium text-red-800 dark:text-red-300 mb-2">
                 Restrictions
               </h3>
-              <p className="mb-2">Sauf autorisation écrite préalable d&apos;AeroAssist, il est interdit de :</p>
+              <p className="mb-2">Sauf autorisation écrite préalable d&apos;Smartly Assistant, il est interdit de :</p>
               <ul className="space-y-1.5 ml-4 list-disc list-outside text-red-700 dark:text-red-400">
                 <li>Reproduire, copier, distribuer ou modifier le code source de la plateforme</li>
                 <li>Effectuer une ingénierie inverse, décompiler ou désassembler la plateforme</li>
@@ -156,7 +156,7 @@ export default function LicensesPage() {
                 <li>Utiliser la plateforme pour des services concurrents ou des fins illégales</li>
                 <li>Contourner les limitations techniques, les restrictions d&apos;accès ou les systèmes de gestion des droits</li>
                 <li>Extraire massivement des données ou des contenus de la plateforme</li>
-                <li>Supprimer ou altérer les mentions de propriété intellectuelle d&apos;AeroAssist</li>
+                <li>Supprimer ou altérer les mentions de propriété intellectuelle d&apos;Smartly Assistant</li>
               </ul>
             </div>
 
@@ -165,16 +165,16 @@ export default function LicensesPage() {
                 Propriété intellectuelle
               </h3>
               <p>
-                L&apos;ensemble de la plateforme AeroAssist, y compris mais sans s&apos;y limiter le code
+                L&apos;ensemble de la plateforme Smartly Assistant, y compris mais sans s&apos;y limiter le code
                 source, les modèles d&apos;intelligence artificielle, les bases de données, les designs,
                 les logos, les textes, les graphismes et la documentation, est la propriété exclusive
-                d&apos;AeroAssist SAS et est protégé par les lois françaises et internationales relatives
+                d&apos;Smartly Assistant SAS et est protégé par les lois françaises et internationales relatives
                 à la propriété intellectuelle.
               </p>
               <p>
                 Toute reproduction, représentation, modification, distribution ou exploitation, totale
                 ou partielle, de tout ou partie des éléments de la plateforme, par quelque moyen que
-                ce soit, sans l&apos;autorisation écrite préalable d&apos;AeroAssist, est strictement
+                ce soit, sans l&apos;autorisation écrite préalable d&apos;Smartly Assistant, est strictement
                 interdite et constitue une contrefaçon sanctionnée par le Code de la Propriété
                 Intellectuelle.
               </p>
@@ -190,13 +190,13 @@ export default function LicensesPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              AeroAssist utilise et intègre diverses bibliothèques et frameworks open source dans sa
+              Smartly Assistant utilise et intègre diverses bibliothèques et frameworks open source dans sa
               plateforme. Nous reconnaissons avec gratitude le travail de la communauté open source et
               nous nous engageons à respecter les conditions de licence de chaque composant.
             </p>
             <p>
               Le tableau ci-dessous présente les principales bibliothèques open source utilisées par
-              AeroAssist :
+              Smartly Assistant :
             </p>
 
             <div className="mt-4 flex items-center gap-2 mb-2">
@@ -247,7 +247,7 @@ export default function LicensesPage() {
                 Remerciements
               </h3>
               <p>
-                AeroAssist tient à remercier chaleureusement les contributeurs et mainteneurs de
+                Smartly Assistant tient à remercier chaleureusement les contributeurs et mainteneurs de
                 ces projets open source. Leur travail exceptionnel contribue de manière significative
                 à la qualité et à la performance de notre plateforme.
               </p>
@@ -272,7 +272,7 @@ export default function LicensesPage() {
             <div className="p-4 bg-amber-50 dark:bg-amber-900/20 rounded-xl border border-amber-200 dark:border-amber-800">
               <p className="text-sm text-amber-800 dark:text-amber-300">
                 <strong>Note :</strong> Cette liste reflète les bibliothèques principales utilisées par
-                AeroAssist au 1er janvier 2025. Elle peut être mise à jour au fil des évolutions de
+                Smartly Assistant au 1er janvier 2025. Elle peut être mise à jour au fil des évolutions de
                 notre plateforme. Les versions indiquées sont les versions actuelles au moment de la
                 publication et peuvent différer des versions effectivement déployées.
               </p>

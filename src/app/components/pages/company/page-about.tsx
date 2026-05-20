@@ -71,7 +71,7 @@ const values = [
 export default function PageAbout() {
   return (
     <PageShell
-      title="À Propos d'AeroAssist"
+      title="À Propos d'Smartly Assistant"
       subtitle="La plateforme IA N°1 pour l'assistance aéroportuaire en Afrique."
       badge="Entreprise"
       badgeColor="bg-blue-600"
@@ -90,7 +90,7 @@ export default function PageAbout() {
               Bâtir l&apos;infrastructure IA de l&apos;aviation africaine
             </h2>
             <p className="text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
-              AeroAssist fournit aux aéroports, compagnies aériennes et gestionnaires de terminaux une
+              Smartly Assistant fournit aux aéroports, compagnies aériennes et gestionnaires de terminaux une
               plateforme IA de nouvelle génération qui automatise 80% des opérations d&apos;assistance
               voyageurs — de l&apos;enregistrement au débarquement.
             </p>
@@ -131,7 +131,7 @@ export default function PageAbout() {
             {
               year: '2021',
               title: 'Fondation à Dakar',
-              desc: "Aminata Diallo et Karim Fofana créent AeroAssist avec la conviction que l'IA peut révolutionner l'assistance voyage en Afrique.",
+              desc: "Aminata Diallo et Karim Fofana créent Smartly Assistant avec la conviction que l'IA peut révolutionner l'assistance voyage en Afrique.",
             },
             {
               year: '2022',
@@ -146,7 +146,7 @@ export default function PageAbout() {
             {
               year: '2024',
               title: 'Leadership continental',
-              desc: "Plus de 150 aéroports et 50 compagnies aériennes partenaires à travers 15 pays. Lancement d'AeroAssist 2.0 avec support multilingue.",
+              desc: "Plus de 150 aéroports et 50 compagnies aériennes partenaires à travers 15 pays. Lancement d'Smartly Assistant 2.0 avec support multilingue.",
             },
           ].map((item) => (
             <div key={item.year} className="relative">
@@ -194,7 +194,7 @@ export default function PageAbout() {
         {...fadeIn}
       >
         <h2 className="text-2xl sm:text-3xl font-bold text-white mb-8 text-center">
-          AeroAssist en chiffres
+          Smartly Assistant en chiffres
         </h2>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
           {keyNumbers.map((stat) => (

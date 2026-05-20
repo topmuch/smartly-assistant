@@ -57,7 +57,7 @@ export default function ExecFooter() {
                 Contactez-nous
               </h2>
               <p className="text-slate-400 text-lg mb-8 max-w-md">
-                Découvrez comment AeroAssist peut transformer votre expérience aéroportuaire. 
+                Découvrez comment Smartly Assistant peut transformer votre expérience aéroportuaire. 
                 Notre équipe est à votre écoute.
               </p>
               <div className="space-y-4">
@@ -150,7 +150,7 @@ export default function ExecFooter() {
                 <Plane className="w-5 h-5 text-white" />
               </div>
               <span className="text-xl font-bold tracking-tight">
-                Aero<span className="text-blue-400">Assist</span>
+                Smartly<span className="text-blue-400"> Assistant</span>
               </span>
             </a>
             <p className="text-sm text-slate-400 leading-relaxed max-w-xs">
@@ -183,7 +183,7 @@ export default function ExecFooter() {
       <div className="border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-slate-500">
-            © {new Date().getFullYear()} AeroAssist. Tous droits réservés.
+            © {new Date().getFullYear()} Smartly Assistant. Tous droits réservés.
           </p>
           <div className="flex items-center gap-6">
             <a href="#" onClick={(e) => e.preventDefault()} className="text-slate-500 hover:text-white transition-colors">

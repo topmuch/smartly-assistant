@@ -18,28 +18,28 @@ const cookies = [
     category: 'Essentiel',
     purpose: 'Maintien de la session utilisateur et authentification',
     duration: '24 heures',
-    provider: 'AeroAssist',
+    provider: 'Smartly Assistant',
   },
   {
     name: 'aeroassist_csrf',
     category: 'Essentiel',
     purpose: 'Protection contre les attaques CSRF (Cross-Site Request Forgery)',
     duration: '24 heures',
-    provider: 'AeroAssist',
+    provider: 'Smartly Assistant',
   },
   {
     name: 'aeroassist_preferences',
     category: 'Préférence',
     purpose: 'Sauvegarde des préférences linguistiques et du thème (clair/sombre)',
     duration: '1 an',
-    provider: 'AeroAssist',
+    provider: 'Smartly Assistant',
   },
   {
     name: 'aeroassist_consent',
     category: 'Essentiel',
     purpose: 'Enregistrement du consentement aux cookies',
     duration: '1 an',
-    provider: 'AeroAssist',
+    provider: 'Smartly Assistant',
   },
   {
     name: '_ga',
@@ -341,7 +341,7 @@ export default function CookiesPage() {
             </h2>
             <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
               <p>
-                AeroAssist se réserve le droit de mettre à jour la présente Politique de Cookies à
+                Smartly Assistant se réserve le droit de mettre à jour la présente Politique de Cookies à
                 tout moment afin de refléter les changements dans les cookies que nous utilisons ou
                 pour d&apos;autres raisons opérationnelles, légales ou réglementaires.
               </p>
@@ -367,7 +367,7 @@ export default function CookiesPage() {
               </p>
               <div className="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700 space-y-2">
                 <p className="text-sm">
-                  <strong className="text-slate-800 dark:text-slate-200">AeroAssist SAS</strong>
+                  <strong className="text-slate-800 dark:text-slate-200">Smartly Assistant SAS</strong>
                 </p>
                 <p className="text-sm">
                   15 Rue de la Paix, 75002 Paris, France

@@ -46,7 +46,7 @@ const articles: BlogArticle[] = [
   {
     title: 'Comment l\'IA Générative Transforme l\'Assistance Voyageurs en 2024',
     excerpt:
-      'Découvrez comment AeroAssist utilise les derniers modèles de langage pour offrir des réponses instantanées en 12 langues africaines et réduire les temps d\'attente de 60%.',
+      'Découvrez comment Smartly Assistant utilise les derniers modèles de langage pour offrir des réponses instantanées en 12 langues africaines et réduire les temps d\'attente de 60%.',
     author: 'Karim Fofana',
     date: '15 Jan 2024',
     readTime: '8 min',
@@ -54,7 +54,7 @@ const articles: BlogArticle[] = [
     gradient: 'from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20',
   },
   {
-    title: 'Nouveau Partenariat : Royal Air Maroc Adopte AeroAssist',
+    title: 'Nouveau Partenariat : Royal Air Maroc Adopte Smartly Assistant',
     excerpt:
       "RAM déploie notre solution d'assistance IA dans ses 15 destinations africaines, marquant une étape clé de notre expansion au Maghreb et en Afrique centrale.",
     author: 'Jean-Marc Bamba',
@@ -64,7 +64,7 @@ const articles: BlogArticle[] = [
     gradient: 'from-emerald-500/10 to-teal-500/10 dark:from-emerald-500/20 dark:to-teal-500/20',
   },
   {
-    title: 'AeroAssist 2.0 : Nouvelles Fonctionnalités et Roadmap 2024',
+    title: 'Smartly Assistant 2.0 : Nouvelles Fonctionnalités et Roadmap 2024',
     excerpt:
       "Découvrez les nouveautés de la version 2.0 : analyse prédictive des flux passagers, intégration baggage tracking et tableau de bord temps réel pour les gestionnaires.",
     author: 'Sofia Ndiaye',
@@ -86,7 +86,7 @@ const articles: BlogArticle[] = [
   {
     title: 'Cas Client : Comment l\'Aéroport d\'Abidjan a Réduit les Files de 45%',
     excerpt:
-      "Témoignage de l'Aéroport Félix-Houphouët-Boigny sur l'impact concret d'AeroAssist sur l'expérience passager et l'efficacité opérationnelle au quotidien.",
+      "Témoignage de l'Aéroport Félix-Houphouët-Boigny sur l'impact concret d'Smartly Assistant sur l'expérience passager et l'efficacité opérationnelle au quotidien.",
     author: 'Sofia Ndiaye',
     date: '12 Déc 2023',
     readTime: '6 min',
@@ -96,7 +96,7 @@ const articles: BlogArticle[] = [
   {
     title: 'Certification ISO 27001 : Notre Engagement pour la Sécurité des Données',
     excerpt:
-      "AeroAssist obtient la certification ISO 27001, renforçant notre position de partenaire de confiance pour les données sensibles de l'industrie aéronautique.",
+      "Smartly Assistant obtient la certification ISO 27001, renforçant notre position de partenaire de confiance pour les données sensibles de l'industrie aéronautique.",
     author: 'Karim Fofana',
     date: '1 Déc 2023',
     readTime: '4 min',

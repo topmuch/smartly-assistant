@@ -35,7 +35,7 @@ export default function PageShell({ children, title, subtitle, badge, badgeColor
               <Plane className="w-4 h-4 text-white" />
             </div>
             <span className="text-lg font-bold text-blue-900 dark:text-white tracking-tight">
-              Aero<span className="text-blue-600 dark:text-blue-400">Assist</span>
+              Smartly<span className="text-blue-600 dark:text-blue-400"> Assistant</span>
             </span>
           </button>
           <button
@@ -76,7 +76,7 @@ export default function PageShell({ children, title, subtitle, badge, badgeColor
       <footer className="bg-slate-900 text-white border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-slate-500">
-            © {new Date().getFullYear()} AeroAssist. Tous droits réservés.
+            © {new Date().getFullYear()} Smartly Assistant. Tous droits réservés.
           </p>
           <button
             onClick={goHome}

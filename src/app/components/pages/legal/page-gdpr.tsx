@@ -46,7 +46,7 @@ const principles = [
   {
     title: 'Responsabilité (Accountability)',
     description:
-      'AeroAssist est responsable du respect de ces principes et doit pouvoir démontrer leur mise en œuvre. Nous documentons l\'ensemble de nos traitements de données.',
+      'Smartly Assistant est responsable du respect de ces principes et doit pouvoir démontrer leur mise en œuvre. Nous documentons l\'ensemble de nos traitements de données.',
   },
 ]
 
@@ -67,13 +67,13 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              AeroAssist SAS s&apos;engage à respecter le Règlement Général sur la Protection des
+              Smartly Assistant SAS s&apos;engage à respecter le Règlement Général sur la Protection des
               Données (RGPD — Règlement UE 2016/679) entré en vigueur le 25 mai 2018. La protection
               des données personnelles de nos utilisateurs, clients et partenaires est au cœur de notre
               stratégie et de nos pratiques.
             </p>
             <p>
-              En tant que responsable de traitement, AeroAssist met en œuvre toutes les mesures
+              En tant que responsable de traitement, Smartly Assistant met en œuvre toutes les mesures
               techniques et organisationnelles nécessaires pour garantir un niveau de protection
               conforme aux exigences du RGPD. Notre approche repose sur la &ldquo;privacy by design&rdquo;
               (protection de la vie privée dès la conception) et la &ldquo;privacy by default&rdquo;
@@ -102,7 +102,7 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              Conformément à l&apos;article 37 du RGPD, AeroAssist a nommé un Délégué à la Protection
+              Conformément à l&apos;article 37 du RGPD, Smartly Assistant a nommé un Délégué à la Protection
               des Données. Le DPO est chargé de :
             </p>
             <ul className="space-y-2 ml-4 list-disc list-outside">
@@ -116,7 +116,7 @@ export default function GdprPage() {
                 <strong className="text-slate-800 dark:text-slate-200">Délégué à la Protection des Données</strong>
               </p>
               <p className="text-sm">Marie Dupont</p>
-              <p className="text-sm">AeroAssist SAS</p>
+              <p className="text-sm">Smartly Assistant SAS</p>
               <p className="text-sm">15 Rue de la Paix, 75002 Paris, France</p>
               <p className="text-sm">
                 <a href="mailto:dpo@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">
@@ -136,7 +136,7 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              Conformément à l&apos;article 5 du RGPD, AeroAssist applique les principes suivants
+              Conformément à l&apos;article 5 du RGPD, Smartly Assistant applique les principes suivants
               à tout traitement de données personnelles :
             </p>
             <div className="space-y-3">
@@ -164,7 +164,7 @@ export default function GdprPage() {
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
               Le RGPD (Chapitre III) confère aux personnes concernées des droits fondamentaux sur leurs
-              données personnelles. AeroAssist garantit le plein exercice de ces droits :
+              données personnelles. Smartly Assistant garantit le plein exercice de ces droits :
             </p>
             <div className="space-y-3">
               <div className="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
@@ -254,7 +254,7 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              Conformément à l&apos;article 30 du RGPD, AeroAssist tient un registre détaillé de
+              Conformément à l&apos;article 30 du RGPD, Smartly Assistant tient un registre détaillé de
               l&apos;ensemble de ses activités de traitement de données personnelles. Ce registre
               comprend pour chaque traitement :
             </p>
@@ -283,7 +283,7 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              Conformément à l&apos;article 35 du RGPD, AeroAssist réalise des Analyses d&apos;Impact
+              Conformément à l&apos;article 35 du RGPD, Smartly Assistant réalise des Analyses d&apos;Impact
               relatives à la Protection des Données (AIPD) pour les traitements susceptibles d&apos;engendrer
               un risque élevé pour les droits et libertés des personnes concernées.
             </p>
@@ -302,7 +302,7 @@ export default function GdprPage() {
               et révisé périodiquement ou lors de toute modification substantielle du traitement.
             </p>
             <p>
-              Lorsque l&apos;AIPD indique un risque résiduel élevé, AeroAssist consulte la CNIL avant
+              Lorsque l&apos;AIPD indique un risque résiduel élevé, Smartly Assistant consulte la CNIL avant
               de procéder au traitement, conformément à l&apos;article 36 du RGPD.
             </p>
           </div>
@@ -316,7 +316,7 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              AeroAssist fait appel à des sous-traitants pour certaines opérations de traitement de
+              Smartly Assistant fait appel à des sous-traitants pour certaines opérations de traitement de
               données. Conformément à l&apos;article 28 du RGPD, nous veillons à ce que chaque
               sous-traitant offre des garanties suffisantes pour mettre en œuvre les mesures
               techniques et organisationnelles appropriées.
@@ -332,7 +332,7 @@ export default function GdprPage() {
               <li>L&apos;obligation de confidentialité du personnel du sous-traitant</li>
               <li>L&apos;assistance à l&apos;exercice des droits des personnes concernées</li>
               <li>L&apos;obligation de supprimer ou restituer les données en fin de contrat</li>
-              <li>L&apos;autorisation d&apos;audit par AeroAssist ou un auditeur mandaté</li>
+              <li>L&apos;autorisation d&apos;audit par Smartly Assistant ou un auditeur mandaté</li>
             </ul>
             <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700">
               <table className="w-full text-sm text-left">
@@ -378,14 +378,14 @@ export default function GdprPage() {
           </h2>
           <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             <p>
-              Pour toute question relative à la conformité RGPD d&apos;AeroAssist, pour exercer vos
+              Pour toute question relative à la conformité RGPD d&apos;Smartly Assistant, pour exercer vos
               droits ou déposer une réclamation, veuillez contacter notre DPO :
             </p>
             <div className="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700 space-y-2">
               <p className="text-sm">
                 <strong className="text-slate-800 dark:text-slate-200">Marie Dupont — Déléguée à la Protection des Données</strong>
               </p>
-              <p className="text-sm">AeroAssist SAS</p>
+              <p className="text-sm">Smartly Assistant SAS</p>
               <p className="text-sm">15 Rue de la Paix, 75002 Paris, France</p>
               <p className="text-sm">
                 <a href="mailto:dpo@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">

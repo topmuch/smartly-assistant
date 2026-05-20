@@ -15,23 +15,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AeroAssist — Plateforme IA d'Assistance Aéroportuaire en Afrique",
-  description: "AeroAssist connecte voyageurs, compagnies aériennes et prestataires aéroportuaires grâce à une plateforme IA intelligente. Enregistrement, bagages, paiement et plus.",
-  keywords: ["AeroAssist", "aéroport", "Afrique", "IA", "voyage", "assistance", "bagages", "compagnies aériennes"],
-  authors: [{ name: "AeroAssist Team" }],
+  title: "Smartly Assistant — Plateforme IA d'Assistance Aéroportuaire en Afrique",
+  description: "Smartly Assistant connecte voyageurs, compagnies aériennes et prestataires aéroportuaires grâce à une plateforme IA intelligente. Enregistrement, bagages, paiement et plus.",
+  keywords: ["Smartly Assistant", "aéroport", "Afrique", "IA", "voyage", "assistance", "bagages", "compagnies aériennes"],
+  authors: [{ name: "Smartly Assistant Team" }],
   icons: {
     icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
   },
   openGraph: {
-    title: "AeroAssist — Assistance Aéroportuaire IA en Afrique",
-    description: "Révolutionnez votre expérience aéroportuaire avec AeroAssist.",
-    siteName: "AeroAssist",
+    title: "Smartly Assistant — Assistance Aéroportuaire IA en Afrique",
+    description: "Révolutionnez votre expérience aéroportuaire avec Smartly Assistant.",
+    siteName: "Smartly Assistant",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AeroAssist — Assistance Aéroportuaire IA",
-    description: "Révolutionnez votre expérience aéroportuaire avec AeroAssist.",
+    title: "Smartly Assistant — Assistance Aéroportuaire IA",
+    description: "Révolutionnez votre expérience aéroportuaire avec Smartly Assistant.",
   },
 };
 

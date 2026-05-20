@@ -83,7 +83,7 @@ export default function ExecTargets() {
             Pour Qui
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-4">
-            AeroAssist s&apos;adapte aux besoins de chaque acteur{' '}
+            Smartly Assistant s&apos;adapte aux besoins de chaque acteur{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-600">
               de l&apos;écosystème aéroportuaire
             </span>

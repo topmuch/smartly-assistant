@@ -90,7 +90,7 @@ export default function PageApiDocs() {
   return (
     <PageShell
       title="Documentation API"
-      subtitle="Intégrez AeroAssist dans vos systèmes avec notre API REST complète."
+      subtitle="Intégrez Smartly Assistant dans vos systèmes avec notre API REST complète."
       badge="Support"
       badgeColor="bg-emerald-600"
     >
@@ -264,7 +264,7 @@ export default function PageApiDocs() {
       {/* CTA */}
       <div className="bg-gradient-to-r from-emerald-600 to-teal-600 dark:from-emerald-800 dark:to-teal-800 rounded-2xl p-8 sm:p-10 text-center">
         <FileCode className="w-10 h-10 text-emerald-200 mx-auto mb-4" />
-        <h3 className="text-xl font-bold text-white mb-2">Prêt à intégrer AeroAssist ?</h3>
+        <h3 className="text-xl font-bold text-white mb-2">Prêt à intégrer Smartly Assistant ?</h3>
         <p className="text-emerald-100 mb-6 max-w-lg mx-auto text-sm">
           Commencez avec notre sandbox gratuit. 10 000 requêtes/mois incluses, sans carte bancaire requise.
         </p>

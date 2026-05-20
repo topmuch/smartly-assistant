@@ -120,7 +120,7 @@ export default function PagePartners() {
       {/* Partner Stats */}
       <motion.section className="mb-16 bg-gradient-to-r from-violet-900 to-violet-800 rounded-2xl p-8 sm:p-12" {...fadeIn}>
         <h2 className="text-2xl sm:text-3xl font-bold text-white mb-8 text-center">
-          L&apos;écosystème AeroAssist en chiffres
+          L&apos;écosystème Smartly Assistant en chiffres
         </h2>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
           {partnerStats.map((stat) => (
@@ -195,7 +195,7 @@ export default function PagePartners() {
             </h2>
             <p className="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
               Que vous soyez compagnie aérienne, gestionnaire d&apos;aéroport, éditeur technologique ou
-              institution gouvernementale, AeroAssist vous propose un programme de partenariat
+              institution gouvernementale, Smartly Assistant vous propose un programme de partenariat
               personnalisé pour maximiser votre impact.
             </p>
             <ul className="space-y-3 mb-6">

@@ -45,7 +45,7 @@ export default function ExecCTA() {
           </h2>
 
           <p className="text-lg text-blue-100/70 max-w-2xl mx-auto mb-10">
-            Plus de 50 compagnies aériennes et 150 aéroports font déjà confiance à AeroAssist. 
+            Plus de 50 compagnies aériennes et 150 aéroports font déjà confiance à Smartly Assistant. 
             Ne laissez pas la concurrence vous distancer.
           </p>
 

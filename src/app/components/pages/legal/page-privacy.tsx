@@ -57,13 +57,13 @@ export default function PrivacyPage() {
             </h2>
             <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
               <p>
-                AeroAssist SAS (&ldquo;AeroAssist&rdquo;, &ldquo;nous&rdquo;, &ldquo;notre&rdquo;) s&apos;engage à
+                Smartly Assistant SAS (&ldquo;Smartly Assistant&rdquo;, &ldquo;nous&rdquo;, &ldquo;notre&rdquo;) s&apos;engage à
                 protéger la vie privée de ses utilisateurs. La présente Politique de Confidentialité décrit
                 les types de données personnelles que nous collectons, les raisons pour lesquelles nous les
                 collectons, et la manière dont nous les utilisons, les partageons et les protégeons.
               </p>
               <p>
-                Cette politique s&apos;applique à tous les services proposés par AeroAssist, notamment notre
+                Cette politique s&apos;applique à tous les services proposés par Smartly Assistant, notamment notre
                 plateforme d&apos;assistance voyageurs en aéroport, notre application mobile, nos services
                 de chatbot IA et tout autre service associé (collectivement, les &ldquo;Services&rdquo;).
               </p>
@@ -73,7 +73,7 @@ export default function PrivacyPage() {
                 de cette politique, veuillez ne pas utiliser nos Services.
               </p>
               <p>
-                AeroAssist SAS est immatriculée au Registre du Commerce et des Sociétés de Paris sous le
+                Smartly Assistant SAS est immatriculée au Registre du Commerce et des Sociétés de Paris sous le
                 numéro XXX XXX XXX. Notre siège social est situé au 15 Rue de la Paix, 75002 Paris, France.
               </p>
             </div>
@@ -213,7 +213,7 @@ export default function PrivacyPage() {
             </h2>
             <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
               <p>
-                AeroAssist ne vend jamais vos données personnelles à des tiers. Nous pouvons partager
+                Smartly Assistant ne vend jamais vos données personnelles à des tiers. Nous pouvons partager
                 vos données uniquement dans les cas suivants :
               </p>
               <ul className="space-y-2 ml-4 list-disc list-outside">
@@ -254,7 +254,7 @@ export default function PrivacyPage() {
             </h2>
             <div className="space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
               <p>
-                La sécurité de vos données est une priorité absolue pour AeroAssist. Nous mettons en
+                La sécurité de vos données est une priorité absolue pour Smartly Assistant. Nous mettons en
                 œuvre des mesures techniques et organisationnelles de haut niveau pour protéger vos
                 informations :
               </p>
@@ -355,7 +355,7 @@ export default function PrivacyPage() {
                   <strong className="text-slate-800 dark:text-slate-200">Délégué à la Protection des Données</strong>
                 </p>
                 <p className="text-sm">
-                  AeroAssist SAS
+                  Smartly Assistant SAS
                 </p>
                 <p className="text-sm">
                   15 Rue de la Paix, 75002 Paris, France

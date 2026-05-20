@@ -129,12 +129,12 @@ export default function PageCareers() {
       badge="Entreprise"
       badgeColor="bg-emerald-600"
     >
-      {/* Why AeroAssist */}
+      {/* Why Smartly Assistant */}
       <motion.section className="mb-16" {...fadeIn}>
         <div className="flex items-center gap-2 mb-4">
           <Heart className="w-5 h-5 text-emerald-600" />
           <span className="text-sm font-semibold text-emerald-600 uppercase tracking-wider">
-            Pourquoi AeroAssist
+            Pourquoi Smartly Assistant
           </span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-8">

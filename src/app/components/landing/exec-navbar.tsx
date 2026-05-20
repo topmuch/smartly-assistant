@@ -62,7 +62,7 @@ export default function ExecNavbar() {
               <Plane className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
             </div>
             <span className={`text-xl sm:text-2xl font-bold tracking-tight ${scrolled ? 'text-blue-900 dark:text-white' : 'text-white'}`}>
-              Aero<span className="text-blue-600 dark:text-blue-400">Assist</span>
+              Smartly<span className="text-blue-600 dark:text-blue-400"> Assistant</span>
             </span>
           </a>
 

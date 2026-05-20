@@ -30,7 +30,7 @@ const stats = [
 const topics = [
   { title: 'Intégrations', description: 'Partagez vos intégrations API, connecteurs et solutions tierces.', icon: Puzzle, posts: 87, color: 'bg-blue-50 dark:bg-blue-950/30 border-blue-200 dark:border-blue-800', iconColor: 'text-blue-600 dark:text-blue-400' },
   { title: 'Bonnes pratiques', description: 'Conseils d\'experts, patterns d\'architecture et guides de déploiement.', icon: Lightbulb, posts: 124, color: 'bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800', iconColor: 'text-amber-600 dark:text-amber-400' },
-  { title: 'Feedback', description: 'Partagez votre expérience AeroAssist et suggérez des améliorations.', icon: ThumbsUp, posts: 65, color: 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800', iconColor: 'text-emerald-600 dark:text-emerald-400' },
+  { title: 'Feedback', description: 'Partagez votre expérience Smartly Assistant et suggérez des améliorations.', icon: ThumbsUp, posts: 65, color: 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800', iconColor: 'text-emerald-600 dark:text-emerald-400' },
   { title: 'Demandes de fonctionnalités', description: 'Proposez et votez pour de nouvelles fonctionnalités et améliorations.', icon: Sparkles, posts: 43, color: 'bg-violet-50 dark:bg-violet-950/30 border-violet-200 dark:border-violet-800', iconColor: 'text-violet-600 dark:text-violet-400' },
   { title: 'Rapports de bugs', description: 'Signalez et suivez les problèmes techniques rencontrés.', icon: Bug, posts: 28, color: 'bg-rose-50 dark:bg-rose-950/30 border-rose-200 dark:border-rose-800', iconColor: 'text-rose-600 dark:text-rose-400' },
   { title: 'Événements', description: 'Webinaires, meetups, conférences et hackathons à venir.', icon: Calendar, posts: 15, color: 'bg-cyan-50 dark:bg-cyan-950/30 border-cyan-200 dark:border-cyan-800', iconColor: 'text-cyan-600 dark:text-cyan-400' },
@@ -48,7 +48,7 @@ const resources = [
   },
   {
     title: 'Workspace Slack',
-    description: 'Discussion en temps réel avec l\'équipe AeroAssist et les autres membres.',
+    description: 'Discussion en temps réel avec l\'équipe Smartly Assistant et les autres membres.',
     icon: MessageCircle,
     link: 'aeroassist.slack.com',
     color: 'bg-purple-600 dark:bg-purple-700',
@@ -85,7 +85,7 @@ const events = [
   },
   {
     date: '6 Mai 2025',
-    title: 'Hackathon AeroAssist 2025 — Défis Baggage & AI',
+    title: 'Hackathon Smartly Assistant 2025 — Défis Baggage & AI',
     format: 'Hybride',
     formatIcon: Radio,
     duration: '48h',
@@ -224,7 +224,7 @@ export default function PageCommunity() {
       {/* Join CTA */}
       <div className="bg-gradient-to-r from-violet-600 to-purple-600 dark:from-violet-800 dark:to-purple-900 rounded-2xl p-8 sm:p-10 text-center">
         <Users className="w-10 h-10 text-violet-200 mx-auto mb-4" />
-        <h3 className="text-xl font-bold text-white mb-2">Rejoignez la communauté AeroAssist</h3>
+        <h3 className="text-xl font-bold text-white mb-2">Rejoignez la communauté Smartly Assistant</h3>
         <p className="text-violet-100 mb-6 max-w-lg mx-auto text-sm">
           Échangez avec des professionnels de l&apos;aviation et des développeurs passionnés. Partagez vos connaissances et apprenez des autres.
         </p>

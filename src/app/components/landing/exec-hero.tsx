@@ -158,7 +158,7 @@ export default function ExecHero() {
                   <Bot className="w-6 h-6 text-white" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <p className="text-white font-bold text-sm">AeroAssist AI</p>
+                  <p className="text-white font-bold text-sm">Smartly Assistant AI</p>
                   <div className="flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 bg-emerald-200 rounded-full animate-pulse" />
                     <span className="text-emerald-100 text-xs">En ligne • Temps réel</span>
