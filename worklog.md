@@ -30,3 +30,30 @@ Stage Summary:
   5. ✅ "Demander une démo" renamed to "Voir la demo" everywhere
 - New user request: "Obtenez votre assistant" button added, both CTAs redirect to #contact section in footer
 - Hero image generated and saved to `/public/images/hero-executive.jpg`
+
+---
+Task ID: 2
+Agent: Main
+Task: Redesign 'Pour Qui' section with real images + multicolor backgrounds, fix dark mode
+
+Work Log:
+- Analyzed uploaded screenshot via VLM — identified green (#10B981), orange (#F97316), violet (#8B5CF6) solid color card style
+- Rewrote `exec-targets.tsx` with:
+  - 4 blocks: Aéroports Régionaux (emerald), Compagnies Aériennes (orange), Gestionnaires de Terminaux (violet), Agences Corporate (blue)
+  - Real Unsplash background images per block
+  - Solid vibrant color overlays (85% opacity) matching screenshot style
+  - CheckCircle2 bullet list for features with white text
+  - 2-column grid layout with min-height cards
+- Fixed dark mode:
+  - Added `ThemeProvider` from `next-themes` to `layout.tsx`
+  - Added Sun/Moon toggle button to `exec-navbar.tsx`
+  - Used `useSyncExternalStore` for hydration-safe mounted check
+  - Added `dark:` variants to all components: navbar, services, how-it-works, targets, FAQ, partners, hero bottom gradient
+  - All sections support dark mode with appropriate colors (slate-800/900 backgrounds, adjusted text colors)
+- Lint passes clean, dev server returns 200
+
+Stage Summary:
+- "Pour Qui" section now features real images with multicolor solid overlays matching screenshot
+- 4 blocks with detailed content (Aéroports Régionaux, Compagnies Aériennes, Gestionnaires de Terminaux, Agences Corporate)
+- Dark mode toggle (🌙/☀️) fully functional in navbar
+- All components updated with dark: variants for proper dark mode support

@@ -32,7 +32,7 @@ const steps = [
 
 export default function ExecHowItWorks() {
   return (
-    <section id="how-it-works" className="py-20 sm:py-28 bg-slate-50">
+    <section id="how-it-works" className="py-20 sm:py-28 bg-slate-50 dark:bg-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -42,16 +42,16 @@ export default function ExecHowItWorks() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14 sm:mb-20"
         >
-          <span className="inline-block text-blue-600 font-semibold text-sm uppercase tracking-wider mb-3">
+          <span className="inline-block text-blue-600 dark:text-blue-400 font-semibold text-sm uppercase tracking-wider mb-3">
             Comment ça marche
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-4">
             Simple comme{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-600">
               1, 2, 3, 4
             </span>
           </h2>
-          <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+          <p className="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">
             Quatre étapes pour transformer votre expérience aéroportuaire.
           </p>
         </motion.div>
@@ -69,19 +69,19 @@ export default function ExecHowItWorks() {
             >
               {/* Connector Line */}
               {index < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-12 left-[60%] w-[80%] h-0.5 bg-gradient-to-r from-blue-200 to-blue-100" />
+                <div className="hidden lg:block absolute top-12 left-[60%] w-[80%] h-0.5 bg-gradient-to-r from-blue-200 dark:from-blue-700 to-blue-100 dark:to-blue-800" />
               )}
 
               {/* Icon Circle */}
-              <div className="relative mx-auto w-24 h-24 bg-white rounded-2xl shadow-lg border border-slate-100 flex items-center justify-center mb-6 z-10">
-                <step.icon className="w-10 h-10 text-blue-600" />
+              <div className="relative mx-auto w-24 h-24 bg-white dark:bg-slate-700 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-600 flex items-center justify-center mb-6 z-10">
+                <step.icon className="w-10 h-10 text-blue-600 dark:text-blue-400" />
                 <span className="absolute -top-2 -right-2 w-8 h-8 bg-blue-900 text-white text-xs font-bold rounded-lg flex items-center justify-center shadow-lg">
                   {step.step}
                 </span>
               </div>
 
-              <h3 className="text-lg font-bold text-slate-900 mb-2">{step.title}</h3>
-              <p className="text-sm text-slate-500 leading-relaxed max-w-xs mx-auto">
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">{step.title}</h3>
+              <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed max-w-xs mx-auto">
                 {step.description}
               </p>
             </motion.div>

@@ -21,7 +21,7 @@ const airlinesRow2 = [
 
 export default function ExecPartners() {
   return (
-    <section id="partners" className="py-20 sm:py-28 bg-white overflow-hidden">
+    <section id="partners" className="py-20 sm:py-28 bg-white dark:bg-slate-900 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -31,16 +31,16 @@ export default function ExecPartners() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14 sm:mb-16"
         >
-          <span className="inline-block text-blue-600 font-semibold text-sm uppercase tracking-wider mb-3">
+          <span className="inline-block text-blue-600 dark:text-blue-400 font-semibold text-sm uppercase tracking-wider mb-3">
             Partenaires
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-4">
             Ils innovent avec{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-600">
               AeroAssist
             </span>
           </h2>
-          <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+          <p className="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">
             Plus de 50 compagnies aériennes et 150 aéroports nous font confiance.
           </p>
         </motion.div>
@@ -49,8 +49,8 @@ export default function ExecPartners() {
       {/* Marquee Container */}
       <div className="relative">
         {/* Fade edges */}
-        <div className="absolute left-0 top-0 bottom-0 w-24 sm:w-32 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-24 sm:w-32 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
+        <div className="absolute left-0 top-0 bottom-0 w-24 sm:w-32 bg-gradient-to-r from-white dark:from-slate-900 to-transparent z-10 pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-24 sm:w-32 bg-gradient-to-l from-white dark:from-slate-900 to-transparent z-10 pointer-events-none" />
 
         {/* Row 1 - Forward */}
         <div className="mb-6 overflow-hidden">
@@ -61,7 +61,7 @@ export default function ExecPartners() {
                 className="flex-shrink-0 mx-3 sm:mx-4"
               >
                 <div
-                  className="flex items-center gap-3 sm:gap-4 px-5 sm:px-8 py-4 sm:py-5 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
+                  className="flex items-center gap-3 sm:gap-4 px-5 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
                   style={{ minWidth: '200px' }}
                 >
                   <div
@@ -71,7 +71,7 @@ export default function ExecPartners() {
                     {airline.code}
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 text-sm sm:text-base">{airline.name}</p>
+                    <p className="font-bold text-slate-900 dark:text-white text-sm sm:text-base">{airline.name}</p>
                     <p className="text-xs text-slate-400 font-medium">{airline.code}</p>
                   </div>
                 </div>
@@ -89,7 +89,7 @@ export default function ExecPartners() {
                 className="flex-shrink-0 mx-3 sm:mx-4"
               >
                 <div
-                  className="flex items-center gap-3 sm:gap-4 px-5 sm:px-8 py-4 sm:py-5 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
+                  className="flex items-center gap-3 sm:gap-4 px-5 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
                   style={{ minWidth: '200px' }}
                 >
                   <div
@@ -99,7 +99,7 @@ export default function ExecPartners() {
                     {airline.code}
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 text-sm sm:text-base">{airline.name}</p>
+                    <p className="font-bold text-slate-900 dark:text-white text-sm sm:text-base">{airline.name}</p>
                     <p className="text-xs text-slate-400 font-medium">{airline.code}</p>
                   </div>
                 </div>

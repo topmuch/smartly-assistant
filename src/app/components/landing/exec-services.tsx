@@ -94,7 +94,7 @@ const itemVariants = {
 
 export default function ExecServices() {
   return (
-    <section id="solutions" className="py-20 sm:py-28 bg-white">
+    <section id="solutions" className="py-20 sm:py-28 bg-white dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -107,13 +107,13 @@ export default function ExecServices() {
           <span className="inline-block text-blue-600 font-semibold text-sm uppercase tracking-wider mb-3">
             Nos Solutions
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-4">
             Une plateforme,{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-600">
               dix services
             </span>
           </h2>
-          <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+          <p className="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">
             Tous les services aéroportuaires intégrés dans une seule application.
           </p>
         </motion.div>
@@ -130,7 +130,7 @@ export default function ExecServices() {
             <motion.div
               key={service.title}
               variants={itemVariants}
-              className="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 border border-slate-100"
+              className="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 border border-slate-100 dark:border-slate-700"
             >
               {/* Image */}
               <div className="relative h-44 overflow-hidden">
@@ -145,9 +145,9 @@ export default function ExecServices() {
                 </div>
               </div>
               {/* Content */}
-              <div className="p-5 sm:p-6">
-                <h3 className="text-lg font-bold text-slate-900 mb-2">{service.title}</h3>
-                <p className="text-sm text-slate-500 leading-relaxed">{service.description}</p>
+              <div className="p-5 sm:p-6 dark:bg-slate-800">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">{service.title}</h3>
+                <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">{service.description}</p>
               </div>
             </motion.div>
           ))}
