@@ -7,8 +7,8 @@ const steps = [
   {
     icon: Smartphone,
     step: '01',
-    title: 'Téléchargez l\'App',
-    description: 'Inscrivez-vous en 30 secondes. AeroAssist est disponible sur iOS et Android.',
+    title: 'Scannez le QR Code',
+    description: 'Scannez le QR code et commencez à dialoguer avec l\'assistant.',
   },
   {
     icon: ScanLine,
