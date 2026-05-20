@@ -21,6 +21,24 @@ const airlinesRow2 = [
   { name: 'Air Sénégal', logo: '/images/partners/air-senegal.png' },
 ]
 
+function LogoCard({ airline }: { airline: { name: string; logo: string } }) {
+  return (
+    <div
+      className="flex items-center justify-center bg-white dark:bg-slate-800 rounded-2xl border border-slate-200/80 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5 group"
+      style={{ minWidth: '180px', width: '180px', height: '90px' }}
+    >
+      <div className="relative w-[160px] h-[68px] flex items-center justify-center">
+        <img
+          src={airline.logo}
+          alt={airline.name}
+          className="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  )
+}
+
 export default function ExecPartners() {
   return (
     <section id="partners" className="py-20 sm:py-28 bg-white dark:bg-slate-900 overflow-hidden">
@@ -51,28 +69,15 @@ export default function ExecPartners() {
       {/* Marquee Container */}
       <div className="relative">
         {/* Fade edges */}
-        <div className="absolute left-0 top-0 bottom-0 w-24 sm:w-32 bg-gradient-to-r from-white dark:from-slate-900 to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-24 sm:w-32 bg-gradient-to-l from-white dark:from-slate-900 to-transparent z-10 pointer-events-none" />
+        <div className="absolute left-0 top-0 bottom-0 w-20 sm:w-28 bg-gradient-to-r from-white dark:from-slate-900 to-transparent z-10 pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-20 sm:w-28 bg-gradient-to-l from-white dark:from-slate-900 to-transparent z-10 pointer-events-none" />
 
         {/* Row 1 - Forward */}
-        <div className="mb-6 overflow-hidden">
+        <div className="mb-5 overflow-hidden">
           <div className="flex animate-marquee-forward">
             {[...airlinesRow1, ...airlinesRow1, ...airlinesRow1].map((airline, i) => (
-              <div
-                key={`r1-${i}`}
-                className="flex-shrink-0 mx-3 sm:mx-4"
-              >
-                <div
-                  className="flex items-center gap-3 sm:gap-4 px-6 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
-                  style={{ minWidth: '220px' }}
-                >
-                  <img
-                    src={airline.logo}
-                    alt={airline.name}
-                    className="h-10 sm:h-12 w-auto object-contain"
-                    loading="lazy"
-                  />
-                </div>
+              <div key={`r1-${i}`} className="flex-shrink-0 mx-2.5 sm:mx-3">
+                <LogoCard airline={airline} />
               </div>
             ))}
           </div>
@@ -82,21 +87,8 @@ export default function ExecPartners() {
         <div className="overflow-hidden">
           <div className="flex animate-marquee-reverse">
             {[...airlinesRow2, ...airlinesRow2, ...airlinesRow2].map((airline, i) => (
-              <div
-                key={`r2-${i}`}
-                className="flex-shrink-0 mx-3 sm:mx-4"
-              >
-                <div
-                  className="flex items-center gap-3 sm:gap-4 px-6 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
-                  style={{ minWidth: '220px' }}
-                >
-                  <img
-                    src={airline.logo}
-                    alt={airline.name}
-                    className="h-10 sm:h-12 w-auto object-contain"
-                    loading="lazy"
-                  />
-                </div>
+              <div key={`r2-${i}`} className="flex-shrink-0 mx-2.5 sm:mx-3">
+                <LogoCard airline={airline} />
               </div>
             ))}
           </div>
