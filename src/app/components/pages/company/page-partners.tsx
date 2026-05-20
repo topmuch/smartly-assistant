@@ -210,7 +210,7 @@ export default function PagePartners() {
               ))}
             </ul>
             <a
-              href="mailto:partenariats@aeroassist.africa"
+              href="mailto:partenariats@smartlyassistant.pro"
               className="inline-flex items-center gap-2 bg-violet-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-violet-700 transition-colors"
             >
               Devenir partenaire <ArrowRight className="w-4 h-4" />

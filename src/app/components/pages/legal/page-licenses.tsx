@@ -262,8 +262,8 @@ export default function LicensesPage() {
                 les fichiers distributifs de la plateforme. Pour obtenir une copie du code source des
                 bibliothèques utilisées ou pour toute question relative à leurs licences, veuillez
                 nous contacter à{' '}
-                <a href="mailto:legal@aeroassist.fr" className="text-blue-600 dark:text-blue-400 hover:underline">
-                  legal@aeroassist.fr
+                <a href="mailto:legal@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">
+                  legal@smartlyassistant.pro
                 </a>
                 .
               </p>

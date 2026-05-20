@@ -373,8 +373,8 @@ export default function CookiesPage() {
                   15 Rue de la Paix, 75002 Paris, France
                 </p>
                 <p className="text-sm">
-                  <a href="mailto:privacy@aeroassist.fr" className="text-blue-600 dark:text-blue-400 hover:underline">
-                    privacy@aeroassist.fr
+                  <a href="mailto:privacy@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">
+                    privacy@smartlyassistant.pro
                   </a>
                 </p>
                 <p className="text-sm">

@@ -198,11 +198,11 @@ export default function PagePress() {
         </p>
         <div className="flex flex-wrap gap-4">
           <a
-            href="mailto:presse@aeroassist.africa"
+            href="mailto:presse@smartlyassistant.pro"
             className="inline-flex items-center gap-2 bg-white text-rose-700 font-semibold px-5 py-2.5 rounded-lg hover:bg-rose-50 transition-colors"
           >
             <Mail className="w-4 h-4" />
-            presse@aeroassist.africa
+            presse@smartlyassistant.pro
           </a>
           <a
             href="tel:+221331234567"

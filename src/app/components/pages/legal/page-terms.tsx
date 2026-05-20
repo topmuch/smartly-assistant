@@ -315,8 +315,8 @@ export default function TermsPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 <strong className="text-slate-800 dark:text-slate-200">Contact :</strong> Pour toute
                 question relative aux présentes CGU, veuillez nous contacter à{' '}
-                <a href="mailto:legal@aeroassist.fr" className="text-blue-600 dark:text-blue-400 hover:underline">
-                  legal@aeroassist.fr
+                <a href="mailto:legal@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">
+                  legal@smartlyassistant.pro
                 </a>
               </p>
             </div>

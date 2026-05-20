@@ -65,19 +65,19 @@ export default function ExecFooter() {
                   <div className="w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center">
                     <Mail className="w-5 h-5 text-blue-400" />
                   </div>
-                  <span>contact@aeroassist.africa</span>
+                  <span>contact@smartlyassistant.pro</span>
                 </div>
                 <div className="flex items-center gap-3 text-slate-300">
                   <div className="w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center">
                     <Phone className="w-5 h-5 text-blue-400" />
                   </div>
-                  <span>+221 33 800 00 00</span>
+                  <span>+221 78 48 58 226</span>
                 </div>
                 <div className="flex items-center gap-3 text-slate-300">
                   <div className="w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center">
                     <MapPin className="w-5 h-5 text-blue-400" />
                   </div>
-                  <span>Dakar, Sénégal — Tours FC, étage 5</span>
+                  <span>Dakar-Sénégal</span>
                 </div>
               </div>
             </div>

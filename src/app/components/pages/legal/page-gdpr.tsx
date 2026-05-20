@@ -119,8 +119,8 @@ export default function GdprPage() {
               <p className="text-sm">AeroAssist SAS</p>
               <p className="text-sm">15 Rue de la Paix, 75002 Paris, France</p>
               <p className="text-sm">
-                <a href="mailto:dpo@aeroassist.fr" className="text-blue-600 dark:text-blue-400 hover:underline">
-                  dpo@aeroassist.fr
+                <a href="mailto:dpo@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">
+                  dpo@smartlyassistant.pro
                 </a>
               </p>
               <p className="text-sm">Téléphone : +33 1 23 45 67 89</p>
@@ -388,8 +388,8 @@ export default function GdprPage() {
               <p className="text-sm">AeroAssist SAS</p>
               <p className="text-sm">15 Rue de la Paix, 75002 Paris, France</p>
               <p className="text-sm">
-                <a href="mailto:dpo@aeroassist.fr" className="text-blue-600 dark:text-blue-400 hover:underline">
-                  dpo@aeroassist.fr
+                <a href="mailto:dpo@smartlyassistant.pro" className="text-blue-600 dark:text-blue-400 hover:underline">
+                  dpo@smartlyassistant.pro
                 </a>
               </p>
               <p className="text-sm">Téléphone : +33 1 23 45 67 89</p>
