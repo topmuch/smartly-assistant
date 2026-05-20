@@ -1,6 +1,6 @@
 'use client'
 
-import { PlaneTakeoff, Hotel, Car, MapPin, Crown, UserCheck, ShoppingBag, Utensils, ArrowRightLeft, ClipboardCheck, TrainFront, Taxi } from 'lucide-react'
+import { PlaneTakeoff, Hotel, Car, MapPin, Crown, UserCheck, ShoppingBag, Utensils, ArrowRightLeft, ClipboardCheck, TrainFront, CircleDot } from 'lucide-react'
 
 const items = [
   { icon: PlaneTakeoff, text: 'Infos Vols' },
@@ -14,7 +14,7 @@ const items = [
   { icon: ArrowRightLeft, text: 'Transfert Aéroport' },
   { icon: ClipboardCheck, text: 'Checking' },
   { icon: TrainFront, text: 'Horaires Bus & Train' },
-  { icon: Taxi, text: 'Réservez un Taxi' },
+  { icon: CircleDot, text: 'Réservez un Taxi' },
 ]
 
 export default function ServiceMarquee() {

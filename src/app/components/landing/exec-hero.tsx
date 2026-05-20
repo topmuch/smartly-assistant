@@ -1,26 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Play, Bot, User, Shield, Zap, Globe } from 'lucide-react'
-
-const chatMessages = [
-  {
-    role: 'user' as const,
-    text: "Mon vol AF123 est retardé. Quelle est la nouvelle heure d'embarquement ?",
-  },
-  {
-    role: 'bot' as const,
-    text: "✅ Vol AF123 — Nouvelle porte B42, embarquement à 14h35. Votre bagage est en transit. Voulez-vous une notification ?",
-  },
-  {
-    role: 'user' as const,
-    text: "Oui, merci ! Et un lounge ?",
-  },
-  {
-    role: 'bot' as const,
-    text: "🎯 Lounge Yennenga accessible avec votre passe. J'ai envoyé le QR code sur votre portable. Profitez de votre attente !",
-  },
-]
+import { ArrowRight, Play, Shield, Zap, Globe, MessageCircle } from 'lucide-react'
 
 export default function ExecHero() {
   const goToDemo = () => {
@@ -138,93 +119,48 @@ export default function ExecHero() {
             </motion.div>
           </motion.div>
 
-          {/* RIGHT — Floating WhatsApp/IA Mockup */}
+          {/* RIGHT — Marketing Image with Floating Badges */}
           <motion.div
             initial={{ opacity: 0, x: 40, scale: 0.95 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}
             transition={{ duration: 0.9, delay: 0.3, ease: 'easeOut' }}
             className="hidden lg:block relative"
           >
-            {/* Glow behind mockup */}
-            <div className="absolute -inset-8 bg-gradient-to-br from-blue-500/15 via-cyan-400/10 to-blue-600/15 blur-3xl rounded-full" />
+            {/* Glow behind image */}
+            <div className="absolute -inset-8 bg-gradient-to-br from-emerald-500/20 via-blue-400/10 to-cyan-500/15 blur-3xl rounded-full" />
 
-            {/* Phone/Chat Mockup */}
-            <div className="relative bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl shadow-2xl overflow-hidden">
-              {/* Mockup Header — WhatsApp style */}
-              <div className="bg-gradient-to-r from-emerald-600 to-emerald-500 px-5 py-4 flex items-center gap-3">
-                <div className="w-11 h-11 bg-white/20 rounded-full flex items-center justify-center">
-                  <Bot className="w-6 h-6 text-white" />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <p className="text-white font-bold text-sm">Smartly Assistant AI</p>
-                  <div className="flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 bg-emerald-200 rounded-full animate-pulse" />
-                    <span className="text-emerald-100 text-xs">En ligne • Temps réel</span>
+            {/* Marketing Image Container */}
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/15">
+              {/* Gradient overlay for bottom text area */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent z-10 pointer-events-none" />
+
+              {/* Image */}
+              <img
+                src="/hero-marketing.png"
+                alt="Voyageur utilisant Smartly Assistant à l'aéroport"
+                className="w-full h-auto object-cover"
+              />
+
+              {/* Bottom CTA overlay — Smartly Assistant chat style */}
+              <div className="absolute bottom-0 left-0 right-0 z-20 px-5 py-4">
+                <div className="flex items-center gap-3 bg-emerald-600/90 backdrop-blur-md rounded-2xl px-4 py-3 shadow-xl">
+                  <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <MessageCircle className="w-5 h-5 text-white" />
                   </div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center">
-                    <Shield className="w-4 h-4 text-white/80" />
+                  <div className="flex-1 min-w-0">
+                    <p className="text-white font-bold text-sm">Smartly Assistant</p>
+                    <p className="text-emerald-100 text-xs">Bonjour ! Comment puis-je vous aider ?</p>
                   </div>
-                </div>
-              </div>
-
-              {/* Chat Messages */}
-              <div className="px-4 py-5 space-y-3 bg-[#0b141a] min-h-[280px]">
-                {chatMessages.map((msg, i) => (
-                  <motion.div
-                    key={i}
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.6 + i * 0.25 }}
-                    className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
-                  >
-                    <div
-                      className={`max-w-[85%] px-3.5 py-2.5 rounded-2xl text-[13px] leading-relaxed ${
-                        msg.role === 'user'
-                          ? 'bg-[#005c4b] text-white rounded-tr-md'
-                          : 'bg-[#202c33] text-[#e9edef] rounded-tl-md'
-                      }`}
-                    >
-                      {msg.text}
-                    </div>
-                  </motion.div>
-                ))}
-
-                {/* Typing indicator */}
-                <motion.div
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ delay: 1.8, duration: 0.5 }}
-                  className="flex justify-start"
-                >
-                  <div className="bg-[#202c33] rounded-2xl rounded-tl-md px-4 py-3 flex items-center gap-1">
-                    <span className="w-2 h-2 bg-white/40 rounded-full animate-bounce" style={{ animationDelay: '0ms' }} />
-                    <span className="w-2 h-2 bg-white/40 rounded-full animate-bounce" style={{ animationDelay: '150ms' }} />
-                    <span className="w-2 h-2 bg-white/40 rounded-full animate-bounce" style={{ animationDelay: '300ms' }} />
-                  </div>
-                </motion.div>
-              </div>
-
-              {/* Mockup Input */}
-              <div className="px-4 py-3 bg-[#1a2731] flex items-center gap-2 border-t border-white/5">
-                <div className="flex-1 bg-[#2a3942] rounded-full px-4 py-2.5 text-xs text-white/40">
-                  Écrire un message...
-                </div>
-                <div className="w-9 h-9 bg-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
-                  <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
-                  </svg>
                 </div>
               </div>
             </div>
 
-            {/* Floating badges around mockup */}
+            {/* Floating badges around image */}
             <motion.div
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 1.2, duration: 0.5 }}
-              className="absolute -top-4 -right-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-2"
+              className="absolute -top-4 -right-4 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-2"
             >
               <Zap className="w-4 h-4 text-amber-400" />
               <span className="text-white text-xs font-semibold">Réponse en &lt;2s</span>
@@ -234,7 +170,7 @@ export default function ExecHero() {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 1.5, duration: 0.5 }}
-              className="absolute -bottom-3 -left-6 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-2"
+              className="absolute -bottom-3 -left-6 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-2"
             >
               <Globe className="w-4 h-4 text-cyan-400" />
               <span className="text-white text-xs font-semibold">12 langues</span>
@@ -244,7 +180,7 @@ export default function ExecHero() {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 1.8, duration: 0.5 }}
-              className="absolute top-1/2 -right-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-2"
+              className="absolute top-1/2 -right-8 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-2"
             >
               <Shield className="w-4 h-4 text-emerald-400" />
               <span className="text-white text-xs font-semibold">ISO 27001</span>
