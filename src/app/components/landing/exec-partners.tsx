@@ -3,20 +3,20 @@
 import { motion } from 'framer-motion'
 
 const airlinesRow1 = [
-  { code: 'ET', name: 'Ethiopian Airlines', color: '#006B3F' },
-  { code: 'SA', name: 'South African Airways', color: '#003B6F' },
-  { code: 'AF', name: 'Air France', color: '#002157' },
-  { code: 'TK', name: 'Turkish Airlines', color: '#C70A0C' },
-  { code: 'QR', name: 'Qatar Airways', color: '#5C0632' },
-  { code: 'EK', name: 'Emirates', color: '#D71921' },
+  { name: 'Air France', logo: '/images/partners/air-france.png' },
+  { name: 'Royal Air Maroc', logo: '/images/partners/royal-air-maroc.png' },
+  { name: 'Air Sénégal', logo: '/images/partners/air-senegal.png' },
+  { name: 'Air Algérie', logo: '/images/partners/air-algerie.jpg' },
+  { name: 'TAP Air Portugal', logo: '/images/partners/tap-air-portugal.png' },
+  { name: 'Air Côte d\'Ivoire', logo: '/images/partners/air-cote-ivoire.png' },
 ]
 
 const airlinesRow2 = [
-  { code: 'AT', name: 'Royal Air Maroc', color: '#C1272D' },
-  { code: 'KQ', name: 'Kenya Airways', color: '#003B6F' },
-  { code: 'MS', name: 'EgyptAir', color: '#003399' },
-  { code: 'RJ', name: 'Royal Jordanian', color: '#8B1A1A' },
-  { code: 'SN', name: 'Brussels Airlines', color: '#003366' },
+  { name: 'Iberia', logo: '/images/partners/iberia.png' },
+  { name: 'Tunisair', logo: '/images/partners/tunisair.png' },
+  { name: 'Brussels Airlines', logo: '/images/partners/brussels-airlines.png' },
+  { name: 'Air Côte d\'Ivoire', logo: '/images/partners/air-cote-ivoire.png' },
+  { name: 'Royal Air Maroc', logo: '/images/partners/royal-air-maroc.png' },
 ]
 
 export default function ExecPartners() {
@@ -61,19 +61,15 @@ export default function ExecPartners() {
                 className="flex-shrink-0 mx-3 sm:mx-4"
               >
                 <div
-                  className="flex items-center gap-3 sm:gap-4 px-5 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
-                  style={{ minWidth: '200px' }}
+                  className="flex items-center gap-3 sm:gap-4 px-6 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
+                  style={{ minWidth: '220px' }}
                 >
-                  <div
-                    className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl flex items-center justify-center text-white font-extrabold text-xl sm:text-2xl shadow-lg"
-                    style={{ backgroundColor: airline.color }}
-                  >
-                    {airline.code}
-                  </div>
-                  <div>
-                    <p className="font-bold text-slate-900 dark:text-white text-sm sm:text-base">{airline.name}</p>
-                    <p className="text-xs text-slate-400 font-medium">{airline.code}</p>
-                  </div>
+                  <img
+                    src={airline.logo}
+                    alt={airline.name}
+                    className="h-10 sm:h-12 w-auto object-contain"
+                    loading="lazy"
+                  />
                 </div>
               </div>
             ))}
@@ -89,19 +85,15 @@ export default function ExecPartners() {
                 className="flex-shrink-0 mx-3 sm:mx-4"
               >
                 <div
-                  className="flex items-center gap-3 sm:gap-4 px-5 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
-                  style={{ minWidth: '200px' }}
+                  className="flex items-center gap-3 sm:gap-4 px-6 sm:px-8 py-4 sm:py-5 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
+                  style={{ minWidth: '220px' }}
                 >
-                  <div
-                    className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl flex items-center justify-center text-white font-extrabold text-xl sm:text-2xl shadow-lg"
-                    style={{ backgroundColor: airline.color }}
-                  >
-                    {airline.code}
-                  </div>
-                  <div>
-                    <p className="font-bold text-slate-900 dark:text-white text-sm sm:text-base">{airline.name}</p>
-                    <p className="text-xs text-slate-400 font-medium">{airline.code}</p>
-                  </div>
+                  <img
+                    src={airline.logo}
+                    alt={airline.name}
+                    className="h-10 sm:h-12 w-auto object-contain"
+                    loading="lazy"
+                  />
                 </div>
               </div>
             ))}
